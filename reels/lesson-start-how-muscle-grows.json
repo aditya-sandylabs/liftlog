@@ -1,0 +1,548 @@
+{
+  "schema": "liftlog-reel-lesson/1",
+  "id": "start-how-muscle-grows",
+  "source": "learn/start.json#start-how-muscle-grows",
+  "title": "How muscles *actually grow*",
+  "startTag": "Live lesson · about 2 min",
+  "lede": "Watch the story. Tap and drag when the crew needs you.",
+  "readHref": "#read",
+  "voice": {
+    "manifest": "audio/voice/start-how-muscle-grows/manifest.json",
+    "name": "Thoma (Indic Parler-TTS)",
+    "gap": 0.3,
+    "tail": 0.6
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "scene",
+      "label": "The big idea",
+      "captions": [
+        {
+          "line": "hook-1",
+          "text": "Bad news for every gym mirror selfie: *lifting* doesn't build your muscle."
+        },
+        {
+          "line": "hook-2",
+          "text": "It just places the *order*. Like Swiggy. The cooking happens later."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "hook-1",
+          "hook-2"
+        ],
+        "moments": {
+          "lift": {
+            "line": "hook-1",
+            "word": "lifting"
+          },
+          "order": {
+            "line": "hook-2",
+            "word": "order"
+          }
+        }
+      },
+      "gags": {
+        "selfie": {
+          "line": "hook-1",
+          "word": "selfie"
+        },
+        "swiggy": {
+          "line": "hook-2",
+          "word": "Swiggy"
+        }
+      }
+    },
+    {
+      "id": "signal",
+      "kind": "scene",
+      "label": "The signal",
+      "captions": [
+        {
+          "line": "signal-1",
+          "text": "When a muscle pulls hard against resistance, it creates *tension*."
+        },
+        {
+          "line": "signal-2",
+          "text": "And *tension* is the signal. Basically, your muscle getting a text marked URGENT."
+        },
+        {
+          "line": "signal-3",
+          "text": "Light weight or heavy weight, both work, as long as the set gets genuinely *hard* and your form stays *controlled*."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "signal-1",
+          "signal-2",
+          "signal-3"
+        ],
+        "moments": {
+          "pull": {
+            "line": "signal-1",
+            "word": "pulls"
+          },
+          "tension": {
+            "line": "signal-2",
+            "word": "tension"
+          },
+          "light": {
+            "line": "signal-3",
+            "word": "Light"
+          },
+          "heavy": {
+            "line": "signal-3",
+            "word": "heavy"
+          },
+          "heavyW": {
+            "line": "signal-3",
+            "word": "weight",
+            "n": 2
+          },
+          "aslong": {
+            "line": "signal-3",
+            "word": "long"
+          },
+          "hard": {
+            "line": "signal-3",
+            "word": "hard"
+          },
+          "controlled": {
+            "line": "signal-3",
+            "word": "controlled"
+          }
+        }
+      },
+      "gags": {
+        "urgent": {
+          "line": "signal-2",
+          "word": "URGENT"
+        }
+      }
+    },
+    {
+      "id": "tap-signal",
+      "kind": "tap",
+      "label": "Your turn",
+      "prompt": "Which set sends the *signal*?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 easy reps — could do 20 more",
+          "correct": false,
+          "feedback": "Twenty easy reps while discussing IPL? That's not a set. That's a social event.",
+          "line": "tap-a"
+        },
+        {
+          "id": "b",
+          "text": "Last reps slow and hard — form still clean",
+          "correct": true,
+          "feedback": "That's the one. Hard, slow, and still clean.",
+          "line": "tap-b"
+        },
+        {
+          "id": "c",
+          "text": "Heaviest weight — form falls apart",
+          "correct": false,
+          "feedback": "Heavy, sure. But that lift looked like an uncle dancing at a wedding. Keep it controlled.",
+          "line": "tap-c"
+        }
+      ],
+      "skipFeedback": "Answer: B. That's the one. Hard, slow, and still clean.",
+      "advanceAfter": 2.6,
+      "voice": {
+        "prompt": "tap-prompt"
+      },
+      "skipPrefix": "Answer: B.",
+      "gags": {
+        "ipl": {
+          "line": "tap-a",
+          "word": "IPL"
+        },
+        "dance": {
+          "line": "tap-c",
+          "word": "dancing"
+        }
+      }
+    },
+    {
+      "id": "order-sent",
+      "kind": "scene",
+      "label": "Order sent",
+      "captions": [
+        {
+          "line": "order-1",
+          "text": "*Order placed*. Now comes the part nobody films for Instagram."
+        },
+        {
+          "line": "order-2",
+          "text": "The actual building happens later, during *recovery*."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "order-1",
+          "order-2"
+        ],
+        "moments": {
+          "stamp": {
+            "line": "order-1",
+            "word": "placed"
+          },
+          "later": {
+            "line": "order-2",
+            "word": "later"
+          },
+          "night": {
+            "line": "order-2",
+            "word": "during"
+          }
+        }
+      },
+      "gags": {
+        "films": {
+          "line": "order-1",
+          "word": "films"
+        }
+      }
+    },
+    {
+      "id": "drag-crew",
+      "kind": "drag",
+      "label": "Your turn",
+      "prompt": "Supply the *repair crew*.",
+      "target": "the muscle",
+      "hint": "Drag a supply onto {target} — or tap it, then tap {target}.",
+      "hintSelected": "Now tap {target} to send it.",
+      "hintPickFirst": "Pick a supply first, then tap {target}.",
+      "tokens": [
+        {
+          "id": "food",
+          "label": "Food",
+          "accept": true,
+          "feedback": "Food. The crew does not work for free.",
+          "line": "drag-food"
+        },
+        {
+          "id": "sleep",
+          "label": "Sleep",
+          "accept": true,
+          "feedback": "Sleep. Yes, scrolling reels at two in the morning is working against you. Including this one.",
+          "line": "drag-sleep"
+        },
+        {
+          "id": "time",
+          "label": "Time between hard sessions",
+          "accept": true,
+          "feedback": "Time between hard sessions. Let them finish the job.",
+          "line": "drag-time"
+        },
+        {
+          "id": "soreness",
+          "label": "More soreness",
+          "accept": false,
+          "feedback": "More soreness? Nope. Limping down the stairs is not a progress report.",
+          "line": "drag-soreness"
+        }
+      ],
+      "doneFeedback": "Crew supplied. Repairs underway.",
+      "skipFeedback": "Food, sleep and time. Soreness is not a progress report.",
+      "outro": {
+        "line": "drag-done",
+        "text": "Crew supplied. Repairs underway.",
+        "duration": 3
+      },
+      "voice": {
+        "prompt": "drag-prompt",
+        "done": "drag-done"
+      },
+      "gags": {
+        "free": {
+          "line": "drag-food",
+          "word": "free"
+        },
+        "putdown": {
+          "line": "drag-sleep",
+          "word": "Including"
+        },
+        "limp": {
+          "line": "drag-soreness",
+          "word": "Limping"
+        }
+      }
+    },
+    {
+      "id": "adapt",
+      "kind": "scene",
+      "label": "Adapt",
+      "captions": [
+        {
+          "line": "adapt-1",
+          "text": "Repeat that cycle, and the muscle can add a little *working tissue*."
+        },
+        {
+          "line": "adapt-2",
+          "text": "Across many sessions. Not *overnight*. Not even after one heroic Monday."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "adapt-1",
+          "adapt-2"
+        ],
+        "moments": {
+          "cycle": {
+            "line": "adapt-1",
+            "word": "Repeat"
+          },
+          "tissue": {
+            "line": "adapt-1",
+            "word": "working"
+          },
+          "across": {
+            "line": "adapt-2",
+            "word": "Across"
+          },
+          "grown": {
+            "line": "adapt-2",
+            "word": "sessions"
+          }
+        }
+      },
+      "gags": {
+        "cape": {
+          "line": "adapt-2",
+          "word": "heroic"
+        },
+        "deflate": {
+          "line": "adapt-2",
+          "word": "Monday"
+        }
+      }
+    },
+    {
+      "id": "progress",
+      "kind": "scene",
+      "label": "Repeat with progress",
+      "chips": [
+        "one more clean rep",
+        "a little more weight",
+        "better control"
+      ],
+      "captions": [
+        {
+          "line": "progress-1",
+          "text": "Soon, the old challenge starts to feel *easy*. That's your cue."
+        },
+        {
+          "line": "progress-2",
+          "text": "Add one small, sensible challenge: one more clean rep, a little more weight, or better control."
+        },
+        {
+          "line": "progress-3",
+          "text": "That's *progressive overload*. Not ego-lifting to impress the guy next to you."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "progress-1",
+          "progress-2",
+          "progress-3"
+        ],
+        "moments": {
+          "easy": {
+            "line": "progress-1",
+            "word": "easy"
+          },
+          "add": {
+            "line": "progress-2",
+            "word": "Add"
+          },
+          "chip1": {
+            "line": "progress-2",
+            "word": "one",
+            "n": 2
+          },
+          "chip2": {
+            "line": "progress-2",
+            "word": "a"
+          },
+          "chip3": {
+            "line": "progress-2",
+            "word": "better"
+          },
+          "heavy": {
+            "line": "progress-2",
+            "word": "weight"
+          },
+          "overload": {
+            "line": "progress-3",
+            "word": "progressive"
+          }
+        },
+        "chips": [
+          "chip1",
+          "chip2",
+          "chip3"
+        ]
+      },
+      "gags": {
+        "ego": {
+          "line": "progress-3",
+          "word": "ego-lifting"
+        },
+        "topple": {
+          "line": "progress-3",
+          "word": "guy"
+        }
+      }
+    },
+    {
+      "id": "monday",
+      "kind": "scene",
+      "label": "Monday",
+      "captions": [
+        {
+          "line": "monday-1",
+          "text": "So, on Monday: log your weight and clean reps. Recover. Then improve one small thing."
+        },
+        {
+          "line": "monday-2",
+          "text": "Small upgrades. Boring? Yes. *Working?* Also yes."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "monday-1",
+          "monday-2"
+        ],
+        "moments": {
+          "weight": {
+            "line": "monday-1",
+            "word": "weight"
+          },
+          "clean": {
+            "line": "monday-1",
+            "word": "clean"
+          },
+          "recover": {
+            "line": "monday-1",
+            "word": "Recover"
+          },
+          "improve": {
+            "line": "monday-1",
+            "word": "improve"
+          },
+          "work": {
+            "line": "monday-2",
+            "word": "upgrades"
+          }
+        }
+      },
+      "gags": {
+        "boring": {
+          "line": "monday-2",
+          "word": "Boring"
+        },
+        "working": {
+          "line": "monday-2",
+          "word": "Working"
+        }
+      }
+    },
+    {
+      "id": "quiz",
+      "kind": "quiz",
+      "label": "Check yourself",
+      "voice": {
+        "intro": "quiz-intro",
+        "right": "quiz-right",
+        "wrong": "quiz-wrong"
+      },
+      "captions": [
+        {
+          "line": "quiz-intro",
+          "text": "Pop quiz. Relax, nobody's spotting you."
+        }
+      ],
+      "gags": {
+        "spot": {
+          "line": "quiz-intro",
+          "word": "nobody's"
+        },
+        "aplus": {
+          "line": "quiz-right",
+          "word": "listening"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "label": "Takeaways",
+      "voice": {
+        "lines": [
+          "end-1"
+        ],
+        "lead": 0.9
+      },
+      "captions": [
+        {
+          "line": "end-1",
+          "text": "Signal. Recover. Repeat. Now go log that set."
+        }
+      ],
+      "gags": {
+        "logset": {
+          "line": "end-1",
+          "word": "set"
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your usual weight now feels easier and every rep stays controlled. What is a sensible next step?",
+      "options": [
+        "Add one clean rep within the planned range",
+        "Replace the exercise with a random new move",
+        "Repeat the set until your technique breaks down"
+      ],
+      "answer": 0,
+      "why": "A small, measurable increase keeps the challenge moving while protecting the quality of the exercise."
+    },
+    {
+      "q": "Which description best matches muscle growth?",
+      "options": [
+        "The muscle grows only while the weight is moving during each set",
+        "Training signals change, then recovery supports adaptation",
+        "Soreness directly measures how much muscle was added"
+      ],
+      "answer": 1,
+      "why": "Training provides the signal. Adaptation unfolds during recovery across many repeated sessions."
+    }
+  ],
+  "takeaways": [
+    "Challenging, controlled sets create tension that signals your muscles to adapt.",
+    "Recovery supplies the time and resources needed for repair and growth.",
+    "Progressive overload means gradually increasing a useful challenge, not forcing a record every session."
+  ],
+  "sources": [
+    {
+      "short": "Schoenfeld 2010 (J Strength Cond Res)",
+      "label": "Schoenfeld BJ (2010) J Strength Cond Res — mechanisms of muscle hypertrophy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20847704/"
+    },
+    {
+      "short": "Schoenfeld et al. 2017 (J Strength Cond Res)",
+      "label": "Schoenfeld BJ et al. (2017) J Strength Cond Res — low- versus high-load training meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28834797/"
+    },
+    {
+      "short": "ACSM 2009 progression models",
+      "label": "American College of Sports Medicine (2009) — progression models in resistance training",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+    }
+  ]
+}

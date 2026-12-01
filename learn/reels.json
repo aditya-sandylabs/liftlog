@@ -1,0 +1,31 @@
+{
+  "_about": "Lessons that open as a live reel by default (written lesson behind 'Read instead'). A lesson not listed here keeps the written view. skin = its style in build/reels/engine/rotation-assignments.json; lesson + voice are paths relative to base. base points at the live engine for local dev; build/reels/ship_reels.mjs rewrites it to 'reels/' in the published copy. Checked by build/validate_learn.mjs.",
+  "base": "reels/",
+  "reels": {
+    "start-how-muscle-grows": {
+      "skin": "toybox",
+      "lesson": "lesson-start-how-muscle-grows.json",
+      "voice": "audio/voice/start-how-muscle-grows/manifest.json"
+    },
+    "start-reading-a-workout": {
+      "skin": "sketchbook",
+      "lesson": "lesson-start-reading-a-workout.json",
+      "voice": "audio/voice/start-reading-a-workout/manifest.json"
+    },
+    "start-first-8-weeks": {
+      "skin": "arcade",
+      "lesson": "lesson-start-first-8-weeks.json",
+      "voice": "audio/voice/start-first-8-weeks/manifest.json"
+    },
+    "start-myths": {
+      "skin": "comic",
+      "lesson": "lesson-start-myths.json",
+      "voice": "audio/voice/start-myths/manifest.json"
+    },
+    "start-safety": {
+      "skin": "toybox",
+      "lesson": "lesson-start-safety.json",
+      "voice": "audio/voice/start-safety/manifest.json"
+    }
+  }
+}

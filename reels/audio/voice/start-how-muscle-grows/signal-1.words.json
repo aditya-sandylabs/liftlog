@@ -1,0 +1,52 @@
+[
+ {
+  "w": "When",
+  "start": 0.08,
+  "end": 0.201
+ },
+ {
+  "w": "a",
+  "start": 0.261,
+  "end": 0.281
+ },
+ {
+  "w": "muscle",
+  "start": 0.322,
+  "end": 0.623
+ },
+ {
+  "w": "pulls",
+  "start": 0.684,
+  "end": 0.965
+ },
+ {
+  "w": "hard",
+  "start": 1.126,
+  "end": 1.307
+ },
+ {
+  "w": "against",
+  "start": 1.347,
+  "end": 1.588
+ },
+ {
+  "w": "resistance,",
+  "start": 1.629,
+  "end": 2.171
+ },
+ {
+  "w": "it",
+  "start": 2.574,
+  "end": 2.674
+ },
+ {
+  "w": "creates",
+  "start": 2.755,
+  "end": 3.157
+ },
+ {
+  "w": "tension.",
+  "start": 3.217,
+  "end": 3.579
+ }
+]

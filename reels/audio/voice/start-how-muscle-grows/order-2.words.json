@@ -1,0 +1,37 @@
+[
+ {
+  "w": "The",
+  "start": 0.12,
+  "end": 0.201
+ },
+ {
+  "w": "actual",
+  "start": 0.281,
+  "end": 0.622
+ },
+ {
+  "w": "building",
+  "start": 0.682,
+  "end": 1.004
+ },
+ {
+  "w": "happens",
+  "start": 1.064,
+  "end": 1.405
+ },
+ {
+  "w": "later,",
+  "start": 1.505,
+  "end": 1.766
+ },
+ {
+  "w": "during",
+  "start": 1.987,
+  "end": 2.248
+ },
+ {
+  "w": "recovery.",
+  "start": 2.288,
+  "end": 2.649
+ }
+]

@@ -1,0 +1,502 @@
+{
+  "schema": "liftlog-reel-lesson/1",
+  "id": "start-first-8-weeks",
+  "source": "learn/start.json#start-first-8-weeks",
+  "title": "Your first 8 weeks: *what to expect*",
+  "startTag": "Live lesson · about 2 min",
+  "lede": "Watch the story. Tap and drag when the hero needs you.",
+  "readHref": "#read",
+  "voice": {
+    "manifest": "audio/voice/start-first-8-weeks/manifest.json",
+    "name": "Thoma (Indic Parler-TTS)",
+    "gap": 0.3,
+    "tail": 0.6
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "scene",
+      "label": "Press start",
+      "captions": [
+        {
+          "line": "hook-1",
+          "text": "Week one. New game. The controls feel like someone else's phone."
+        },
+        {
+          "line": "hook-2",
+          "text": "Expect smoother movement, quick strength gains, and less soreness."
+        },
+        {
+          "line": "hook-3",
+          "text": "The mirror may change more slowly. That does not erase real improvement."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "hook-1",
+          "hook-2",
+          "hook-3"
+        ],
+        "moments": {
+          "start": {
+            "line": "hook-1",
+            "word": "one"
+          },
+          "smooth": {
+            "line": "hook-2",
+            "word": "smoother"
+          },
+          "strong": {
+            "line": "hook-2",
+            "word": "strength"
+          },
+          "sore": {
+            "line": "hook-2",
+            "word": "soreness"
+          },
+          "mirror": {
+            "line": "hook-3",
+            "word": "mirror"
+          },
+          "real": {
+            "line": "hook-3",
+            "word": "improvement"
+          }
+        }
+      },
+      "gags": {
+        "phone": {
+          "line": "hook-1",
+          "word": "phone"
+        }
+      }
+    },
+    {
+      "id": "driver",
+      "kind": "scene",
+      "label": "Driver upgrade",
+      "captions": [
+        {
+          "line": "driver-1",
+          "text": "First, your nervous system learns."
+        },
+        {
+          "line": "driver-2",
+          "text": "Your brain gets better at recruiting muscle, and at coordinating the setup, balance and path."
+        },
+        {
+          "line": "driver-3",
+          "text": "Upgrading the driver before rebuilding the engine. Same car, you've just stopped stalling at signals."
+        },
+        {
+          "line": "driver-4",
+          "text": "In an early study, neural factors explained more of the initial strength gain. Muscle growth contributed more later."
+        },
+        {
+          "line": "driver-5",
+          "text": "That's a group pattern, not your personal timetable."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "driver-1",
+          "driver-2",
+          "driver-3",
+          "driver-4",
+          "driver-5"
+        ],
+        "moments": {
+          "brain": {
+            "line": "driver-2",
+            "word": "brain"
+          },
+          "setup": {
+            "line": "driver-2",
+            "word": "setup"
+          },
+          "balance": {
+            "line": "driver-2",
+            "word": "balance"
+          },
+          "path": {
+            "line": "driver-2",
+            "word": "path"
+          },
+          "engine": {
+            "line": "driver-3",
+            "word": "engine"
+          },
+          "stall": {
+            "line": "driver-3",
+            "word": "stalling"
+          },
+          "chart": {
+            "line": "driver-4",
+            "word": "study"
+          },
+          "later": {
+            "line": "driver-4",
+            "word": "later"
+          },
+          "pattern": {
+            "line": "driver-5",
+            "word": "timetable"
+          }
+        }
+      },
+      "gags": {
+        "signals": {
+          "line": "driver-3",
+          "word": "signals"
+        }
+      }
+    },
+    {
+      "id": "soreness",
+      "kind": "scene",
+      "label": "The soreness boss",
+      "captions": [
+        {
+          "line": "sore-1",
+          "text": "New exercises can leave you sore after the session."
+        },
+        {
+          "line": "sore-2",
+          "text": "Repeating a familiar challenge often reduces that response."
+        },
+        {
+          "line": "sore-3",
+          "text": "Less soreness doesn't mean it stopped working. It means you can sit cross-legged at family functions again."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "sore-1",
+          "sore-2",
+          "sore-3"
+        ],
+        "moments": {
+          "boss": {
+            "line": "sore-1",
+            "word": "sore"
+          },
+          "repeat": {
+            "line": "sore-2",
+            "word": "Repeating"
+          },
+          "shrink": {
+            "line": "sore-2",
+            "word": "reduces"
+          },
+          "still": {
+            "line": "sore-3",
+            "word": "working"
+          }
+        }
+      },
+      "gags": {
+        "sit": {
+          "line": "sore-3",
+          "word": "cross-legged"
+        }
+      }
+    },
+    {
+      "id": "swelling",
+      "kind": "scene",
+      "label": "The pump balloon",
+      "captions": [
+        {
+          "line": "swell-1",
+          "text": "Early on, measured size can include temporary swelling from unfamiliar training."
+        },
+        {
+          "line": "swell-2",
+          "text": "One pumped arm, one sore morning, or one tape measurement can't tell the whole story."
+        },
+        {
+          "line": "swell-3",
+          "text": "Compare photos under similar conditions. Not tube light one week, and wedding lighting the next."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "swell-1",
+          "swell-2",
+          "swell-3"
+        ],
+        "moments": {
+          "pump": {
+            "line": "swell-1",
+            "word": "swelling"
+          },
+          "cards": {
+            "line": "swell-2",
+            "word": "pumped"
+          },
+          "story": {
+            "line": "swell-2",
+            "word": "story"
+          },
+          "photos": {
+            "line": "swell-3",
+            "word": "photos"
+          }
+        }
+      },
+      "gags": {
+        "wedding": {
+          "line": "swell-3",
+          "word": "wedding"
+        }
+      }
+    },
+    {
+      "id": "tap-week6",
+      "kind": "tap",
+      "label": "Your turn",
+      "prompt": "Week six was messy. *Have you failed?*",
+      "options": [
+        {
+          "id": "a",
+          "text": "GAME OVER — restart from week one",
+          "correct": false,
+          "feedback": "Rage-quit over one messy week? No. Sleep, stress and normal variation can move performance around.",
+          "line": "tap-a"
+        },
+        {
+          "id": "b",
+          "text": "No — judge the trend across sessions",
+          "correct": true,
+          "feedback": "Correct. One messy week isn't failure. Judge the trend across sessions.",
+          "line": "tap-b"
+        },
+        {
+          "id": "c",
+          "text": "Wrong program — switch tonight",
+          "correct": false,
+          "feedback": "Ditch the program after one bad week? That's breaking up over one late reply. Judge the trend across sessions.",
+          "line": "tap-c"
+        }
+      ],
+      "skipFeedback": "Answer: B. One messy week isn't failure. Judge the trend across sessions.",
+      "skipPrefix": "Answer: B.",
+      "advanceAfter": 2.6,
+      "voice": {
+        "prompt": "tap-prompt"
+      },
+      "gags": {
+        "quit": {
+          "line": "tap-a",
+          "word": "No"
+        },
+        "reply": {
+          "line": "tap-c",
+          "word": "reply"
+        }
+      }
+    },
+    {
+      "id": "newbie",
+      "kind": "scene",
+      "label": "XP gets slower",
+      "captions": [
+        {
+          "line": "newbie-1",
+          "text": "Beginners often improve quickly, because nearly everything is new."
+        },
+        {
+          "line": "newbie-2",
+          "text": "Later, the easy wins get smaller and progress slows. That's normal adaptation, not a broken program."
+        },
+        {
+          "line": "newbie-3",
+          "text": "Don't compare your week eight with someone else's year eight. He's been playing since Dhoni had long hair."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "newbie-1",
+          "newbie-2",
+          "newbie-3"
+        ],
+        "moments": {
+          "fast": {
+            "line": "newbie-1",
+            "word": "quickly"
+          },
+          "later": {
+            "line": "newbie-2",
+            "word": "Later"
+          },
+          "slow": {
+            "line": "newbie-2",
+            "word": "slows"
+          },
+          "bug": {
+            "line": "newbie-2",
+            "word": "broken"
+          },
+          "board": {
+            "line": "newbie-3",
+            "word": "compare"
+          }
+        }
+      },
+      "gags": {
+        "mullet": {
+          "line": "newbie-3",
+          "word": "hair"
+        }
+      }
+    },
+    {
+      "id": "drag-quest",
+      "kind": "drag",
+      "label": "Your turn",
+      "prompt": "Load your *quest log*",
+      "target": "the quest log",
+      "hint": "Drag a power-up onto {target} — or tap it, then tap {target}.",
+      "hintSelected": "Now tap {target} to load it.",
+      "hintPickFirst": "Pick a power-up first, then tap {target}.",
+      "tokens": [
+        {
+          "id": "show",
+          "label": "Show up",
+          "accept": true,
+          "feedback": "Showing up. You can't level up if you never load the game.",
+          "line": "drag-show"
+        },
+        {
+          "id": "log",
+          "label": "Log the session",
+          "accept": true,
+          "feedback": "Logging the session. Weights, reps and technique notes. Now your progress has a save file.",
+          "line": "drag-log"
+        },
+        {
+          "id": "practise",
+          "label": "Practise a few repeatable exercises",
+          "accept": true,
+          "feedback": "Practising a few repeatable exercises. Same moves, more chances to learn.",
+          "line": "drag-practise"
+        },
+        {
+          "id": "perfect",
+          "label": "Be perfect",
+          "accept": false,
+          "feedback": "Be perfect? Bounced. Perfection mostly gives you reasons to skip Tuesday.",
+          "line": "drag-perfect"
+        }
+      ],
+      "doneFeedback": "Quest log loaded.",
+      "skipFeedback": "Show up, log the session, practise a few repeatable exercises. Perfection isn't on the list.",
+      "outro": {
+        "line": "drag-done",
+        "text": "Quest log loaded. Consistency gives your body enough useful exposures to learn and adapt.",
+        "duration": 3
+      },
+      "voice": {
+        "prompt": "drag-prompt",
+        "done": "drag-done"
+      },
+      "gags": {
+        "game": {
+          "line": "drag-show",
+          "word": "game"
+        },
+        "tuesday": {
+          "line": "drag-perfect",
+          "word": "Tuesday"
+        }
+      }
+    },
+    {
+      "id": "quiz",
+      "kind": "quiz",
+      "label": "Check yourself",
+      "voice": {
+        "intro": "quiz-intro",
+        "right": "quiz-right",
+        "wrong": "quiz-wrong"
+      },
+      "captions": [
+        {
+          "line": "quiz-intro",
+          "text": "Boss round. Two questions. No cheat codes."
+        }
+      ],
+      "gags": {
+        "codes": {
+          "line": "quiz-intro",
+          "word": "codes"
+        },
+        "unlocked": {
+          "line": "quiz-right",
+          "word": "unlocked"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "label": "Takeaways",
+      "voice": {
+        "lines": [
+          "end-1"
+        ],
+        "lead": 0.9
+      },
+      "captions": [
+        {
+          "line": "end-1",
+          "text": "Strength can rise before size. Keep showing up, and judge the trend."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You are stronger after two weeks but look similar. What is the best explanation?",
+      "options": [
+        "Your nervous system and movement skill improved early",
+        "The program failed because appearance did not change",
+        "Every strength increase must be temporary swelling"
+      ],
+      "answer": 0,
+      "why": "Early performance can improve through coordination and neural changes before visible growth is clear."
+    },
+    {
+      "q": "A familiar workout causes less soreness than before. What should you conclude?",
+      "options": [
+        "The workout is useless unless soreness returns",
+        "Your body may have adapted to the repeated challenge",
+        "You should replace every exercise immediately"
+      ],
+      "answer": 1,
+      "why": "A repeated exercise often causes less soreness. Use performance and consistency, not soreness alone, to judge training."
+    }
+  ],
+  "takeaways": [
+    "Early strength gains come partly from learning to coordinate and recruit muscle better.",
+    "Soreness often falls as an exercise becomes familiar, and that does not mean progress stopped.",
+    "Fast beginner progress slows eventually, so judge trends and keep training consistently."
+  ],
+  "sources": [
+    {
+      "short": "Moritani & deVries 1979",
+      "label": "Moritani T, deVries HA (1979) — neural factors versus hypertrophy during early strength gain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/453338/"
+    },
+    {
+      "short": "Damas et al. 2016 (Eur J Appl Physiol)",
+      "label": "Damas F et al. (2016) Eur J Appl Physiol — early size increases and edema-related swelling",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26280652/"
+    },
+    {
+      "short": "Hyldahl et al. 2017 (Exerc Sport Sci Rev)",
+      "label": "Hyldahl RD et al. (2017) Exerc Sport Sci Rev — mechanisms and mediators of the repeated-bout effect",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27782911/"
+    }
+  ]
+}

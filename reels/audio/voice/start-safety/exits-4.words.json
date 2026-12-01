@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Bench",
+  "start": 0.14,
+  "end": 0.401
+ },
+ {
+  "w": "pressing?",
+  "start": 0.461,
+  "end": 0.822
+ },
+ {
+  "w": "Confirm",
+  "start": 0.882,
+  "end": 1.263
+ },
+ {
+  "w": "your",
+  "start": 1.283,
+  "end": 1.403
+ },
+ {
+  "w": "chest",
+  "start": 1.444,
+  "end": 1.744
+ },
+ {
+  "w": "and",
+  "start": 1.764,
+  "end": 1.845
+ },
+ {
+  "w": "neck",
+  "start": 1.865,
+  "end": 2.025
+ },
+ {
+  "w": "are",
+  "start": 2.065,
+  "end": 2.145
+ },
+ {
+  "w": "protected,",
+  "start": 2.145,
+  "end": 2.566
+ },
+ {
+  "w": "or",
+  "start": 2.927,
+  "end": 3.007
+ },
+ {
+  "w": "use",
+  "start": 3.108,
+  "end": 3.248
+ },
+ {
+  "w": "a",
+  "start": 3.288,
+  "end": 3.308
+ },
+ {
+  "w": "different",
+  "start": 3.368,
+  "end": 3.689
+ },
+ {
+  "w": "setup.",
+  "start": 3.709,
+  "end": 3.97
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "w": "Crew",
+  "start": 0.02,
+  "end": 0.181
+ },
+ {
+  "w": "supplied.",
+  "start": 0.241,
+  "end": 0.683
+ },
+ {
+  "w": "Repairs",
+  "start": 0.985,
+  "end": 1.407
+ },
+ {
+  "w": "underway.",
+  "start": 1.548,
+  "end": 1.869
+ }
+]

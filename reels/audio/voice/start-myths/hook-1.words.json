@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Gym",
+  "start": 0.18,
+  "end": 0.361
+ },
+ {
+  "w": "myths",
+  "start": 0.461,
+  "end": 0.702
+ },
+ {
+  "w": "spread",
+  "start": 0.862,
+  "end": 1.123
+ },
+ {
+  "w": "faster",
+  "start": 1.183,
+  "end": 1.544
+ },
+ {
+  "w": "than",
+  "start": 1.604,
+  "end": 1.744
+ },
+ {
+  "w": "good-morning",
+  "start": 1.844,
+  "end": 2.325
+ },
+ {
+  "w": "forwards",
+  "start": 2.365,
+  "end": 2.706
+ },
+ {
+  "w": "on",
+  "start": 2.826,
+  "end": 2.907
+ },
+ {
+  "w": "the",
+  "start": 2.927,
+  "end": 3.007
+ },
+ {
+  "w": "family",
+  "start": 3.047,
+  "end": 3.328
+ },
+ {
+  "w": "WhatsApp",
+  "start": 3.428,
+  "end": 3.969
+ },
+ {
+  "w": "group.",
+  "start": 4.049,
+  "end": 4.27
+ }
+]

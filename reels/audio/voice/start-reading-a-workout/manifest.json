@@ -1,0 +1,268 @@
+{
+ "voice": "Thoma",
+ "model": "Indic Parler-TTS (ai4bharat/indic-parler-tts via Apache-2.0 mirror naklitechie/indic-parler-tts), fp16 CUDA",
+ "prompt": "Thoma speaks in an upbeat, expressive and slightly playful tone at a slightly fast pace, with clear diction, like an energetic fitness coach cracking a joke. The recording is of very high quality, with the speaker's voice sounding clear and very close up, with no background noise.",
+ "seed": 42,
+ "retry_seeds": [
+  1042,
+  2042,
+  3042
+ ],
+ "sample_rate_wav": 44100,
+ "loudness": "per line -16 LUFS integrated, true peak <= -1.5 dBTP (mp3 64 kbps mono)",
+ "version": "v1",
+ "note": "Narration v1 (batch 1), recorded 2026-12-01 from briefs/start-reading-a-workout.md as approved: main line text only (bracketed alternatives and (joke)/(correct) markers stripped). Identical prompt, generation settings, seeds, QC and post-processing to the pilot v3 (start-how-muscle-grows). Scripts: start-reading-a-workout/scripts/ (b1_common.py, gen_b1.py, run_gen_b1.sh, post_b1.py, reselect_b1.py), shared by all four batch-1 lessons. Respelt for the model only (caption text unchanged, see tts_input): rir-1, drag-done.",
+ "lines": {
+  "hook-1": {
+   "text": "Your plan has a line like this. It looks like a board exam question.",
+   "file": "hook-1.mp3",
+   "duration_s": 3.91,
+   "words": "hook-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "hook-2": {
+   "text": "Relax. It's a short set of instructions, not a maths exam. Let's decode it.",
+   "file": "hook-2.mp3",
+   "duration_s": 4.6,
+   "words": "hook-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "reps-1": {
+   "text": "First, pick a weight you expect to lift for eight to ten reps, cleanly.",
+   "file": "reps-1.mp3",
+   "duration_s": 3.61,
+   "words": "reps-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "reps-2": {
+   "text": "One repetition is one complete movement.",
+   "file": "reps-2.mp3",
+   "duration_s": 2.34,
+   "words": "reps-2.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "reps-3": {
+   "text": "Stop inside the range when you estimate that two clean reps remain.",
+   "file": "reps-3.mp3",
+   "duration_s": 3.32,
+   "words": "reps-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "set-1": {
+   "text": "That group of reps is one set.",
+   "file": "set-1.mp3",
+   "duration_s": 2.01,
+   "words": "set-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "set-2": {
+   "text": "Record what you actually did, not what your ego hoped happened. Your logbook isn't Instagram.",
+   "file": "set-2.mp3",
+   "duration_s": 5.19,
+   "words": "set-2.words.json",
+   "seed": 3042,
+   "recorded": "v1"
+  },
+  "rir-1": {
+   "text": "Now RIR, reps in reserve: the clean reps you think were left in the tank.",
+   "file": "rir-1.mp3",
+   "duration_s": 4.45,
+   "words": "rir-1.words.json",
+   "seed": 42,
+   "recorded": "v1",
+   "tts_input": "Now R I R, reps in reserve: the clean reps you think were left in the tank."
+  },
+  "rir-2": {
+   "text": "Two reps in reserve means you stopped, believing you could do about two more.",
+   "file": "rir-2.mp3",
+   "duration_s": 3.73,
+   "words": "rir-2.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "rir-3": {
+   "text": "It's an estimate, not a laboratory reading. Nobody is wiring your biceps to a hospital monitor.",
+   "file": "rir-3.mp3",
+   "duration_s": 5.48,
+   "words": "rir-3.words.json",
+   "seed": 2042,
+   "recorded": "v1"
+  },
+  "rir-4": {
+   "text": "Beginners often get better at judging it through practice.",
+   "file": "rir-4.mp3",
+   "duration_s": 3.1,
+   "words": "rir-4.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-prompt": {
+   "text": "Your turn. Which of these sets ended at two reps in reserve?",
+   "file": "tap-prompt.mp3",
+   "duration_s": 3.55,
+   "words": "tap-prompt.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-a": {
+   "text": "Comfortable, with several clean reps left? That's more like four in reserve. Comfortable is for your sofa.",
+   "file": "tap-a.mp3",
+   "duration_s": 6.27,
+   "words": "tap-a.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-b": {
+   "text": "That's it. About two clean reps left in the tank.",
+   "file": "tap-b.mp3",
+   "duration_s": 2.62,
+   "words": "tap-b.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-c": {
+   "text": "Nothing clean left? That's zero reps in reserve, your limit. Today's plan said stop with two left.",
+   "file": "tap-c.mp3",
+   "duration_s": 5.39,
+   "words": "tap-c.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "rest-1": {
+   "text": "Then rest for two minutes. Start the timer after the set ends.",
+   "file": "rest-1.mp3",
+   "duration_s": 3.63,
+   "words": "rest-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "rest-2": {
+   "text": "Rest is not cheating. It keeps the next set looking like training, not a dramatic furniture move.",
+   "file": "rest-2.mp3",
+   "duration_s": 5.22,
+   "words": "rest-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "adjust-1": {
+   "text": "Ten reps, with about four in reserve? Too easy. Next set, consider a small weight increase.",
+   "file": "adjust-1.mp3",
+   "duration_s": 5.49,
+   "words": "adjust-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "adjust-2": {
+   "text": "Missed eight, or lost clean technique? Too hard. Reduce the weight a little.",
+   "file": "adjust-2.mp3",
+   "duration_s": 3.83,
+   "words": "adjust-2.words.json",
+   "seed": 2042,
+   "recorded": "v1"
+  },
+  "adjust-3": {
+   "text": "Useful information, not failure. Definitely not a breakup.",
+   "file": "adjust-3.mp3",
+   "duration_s": 3.05,
+   "words": "adjust-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-prompt": {
+   "text": "Your turn. Drag each part onto the page and write today's plan.",
+   "file": "drag-prompt.mp3",
+   "duration_s": 3.53,
+   "words": "drag-prompt.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-sets": {
+   "text": "Three sets, same goal each time. Reps may fall slightly as fatigue builds. That's normal.",
+   "file": "drag-sets.mp3",
+   "duration_s": 5.29,
+   "words": "drag-sets.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-reps": {
+   "text": "Eight to ten reps. Stop inside the range.",
+   "file": "drag-reps.mp3",
+   "duration_s": 2.4,
+   "words": "drag-reps.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-rir": {
+   "text": "Two reps in reserve. Two clean ones left in the tank.",
+   "file": "drag-rir.mp3",
+   "duration_s": 3.08,
+   "words": "drag-rir.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-rest": {
+   "text": "Two minutes of rest. The timer starts after the set ends.",
+   "file": "drag-rest.mp3",
+   "duration_s": 3.23,
+   "words": "drag-rest.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-skip": {
+   "text": "Skip the rest? Bounced. Rest is part of the plan, not a tea break you have to earn.",
+   "file": "drag-skip.mp3",
+   "duration_s": 4.53,
+   "words": "drag-skip.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-done": {
+   "text": "Now read it aloud. Three sets of eight to ten reps. Stop with about two clean reps left. Rest two minutes between sets. Decoded, and nobody needed tuition classes.",
+   "file": "drag-done.mp3",
+   "duration_s": 9.45,
+   "words": "drag-done.words.json",
+   "seed": 42,
+   "recorded": "v1",
+   "tts_input": "Now read it aloud. Three sets of eight to ten reps. Stop with about two clean reps left. Rest two minutes between sets. Decoded, and nobody needed tution classes."
+  },
+  "quiz-intro": {
+   "text": "Two quick questions. Calculators not allowed.",
+   "file": "quiz-intro.mp3",
+   "duration_s": 2.44,
+   "words": "quiz-intro.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "quiz-right": {
+   "text": "Correct. Buddy is drawing you a gold star.",
+   "file": "quiz-right.mp3",
+   "duration_s": 2.17,
+   "words": "quiz-right.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "quiz-wrong": {
+   "text": "Not quite. Here's why.",
+   "file": "quiz-wrong.mp3",
+   "duration_s": 1.65,
+   "words": "quiz-wrong.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "end-1": {
+   "text": "Sets, reps, rest, and reps in reserve. Decoded. Now go log your first set.",
+   "file": "end-1.mp3",
+   "duration_s": 4.87,
+   "words": "end-1.words.json",
+   "seed": 2042,
+   "recorded": "v1"
+  }
+ },
+ "total_duration_s": 123.43
+}

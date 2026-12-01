@@ -1,0 +1,61 @@
+{
+ "music": {
+  "credit": "\"Funked Up\" by Joth \u2014 OpenGameArt.org (CC0)",
+  "page": "https://opengameart.org/content/funked-up",
+  "lufs": -16.0
+ },
+ "sources": {
+  "\"Funked Up\" by Joth \u2014 OpenGameArt.org (CC0)": [
+   "Funked Up.mp3"
+  ],
+  "BigSoundBank.com, Joseph Sardin (CC0 1.0)": [
+   "0206_large-spring.ogg",
+   "0425_nocturnal-insect-2.ogg",
+   "0572_whoosh-1.ogg",
+   "1796_whoosh-4.ogg",
+   "1797_whoosh-5.ogg",
+   "1801_whoosh-8.ogg",
+   "2272_cartoon-block-3.ogg",
+   "2277_boing-cartoon-1.ogg",
+   "2282_boing-cartoon-6.ogg",
+   "2283_boing-cartoon-7.ogg",
+   "3449_shoe-squeak-3.ogg"
+  ],
+  "Kenney.nl \u2014 casinoaudio pack (CC0 1.0)": [
+   "k_casinoaudio_card-place-1.ogg",
+   "k_casinoaudio_card-place-2.ogg",
+   "k_casinoaudio_card-place-3.ogg"
+  ],
+  "Kenney.nl \u2014 impactsounds pack (CC0 1.0)": [
+   "k_impactsounds_impactMetal_light_000.ogg",
+   "k_impactsounds_impactMetal_light_001.ogg",
+   "k_impactsounds_impactMetal_light_002.ogg",
+   "k_impactsounds_impactMetal_light_003.ogg",
+   "k_impactsounds_impactMetal_medium_000.ogg",
+   "k_impactsounds_impactMetal_medium_002.ogg",
+   "k_impactsounds_impactPlank_medium_001.ogg",
+   "k_impactsounds_impactPlank_medium_003.ogg",
+   "k_impactsounds_impactPlate_heavy_000.ogg",
+   "k_impactsounds_impactPunch_heavy_000.ogg",
+   "k_impactsounds_impactPunch_heavy_001.ogg",
+   "k_impactsounds_impactPunch_heavy_002.ogg",
+   "k_impactsounds_impactWood_heavy_001.ogg",
+   "k_impactsounds_impactWood_heavy_004.ogg"
+  ],
+  "Kenney.nl \u2014 musicjingles pack (CC0 1.0)": [
+   "k_musicjingles_jingles_SAX02.ogg",
+   "k_musicjingles_jingles_SAX07.ogg",
+   "k_musicjingles_jingles_SAX08.ogg",
+   "k_musicjingles_jingles_SAX10.ogg",
+   "k_musicjingles_jingles_SAX16.ogg"
+  ],
+  "OpenGameArt.org \u2014 37-hitspunches (CC0 1.0)": [
+   "hit20.mp3.flac",
+   "hit21.mp3.flac",
+   "hit22.mp3.flac"
+  ],
+  "OpenGameArt.org \u2014 book-flip-sounds (CC0 1.0)": [
+   "BookFlip3.wav"
+  ]
+ }
+}

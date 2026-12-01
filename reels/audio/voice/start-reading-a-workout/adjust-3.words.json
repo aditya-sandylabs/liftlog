@@ -1,0 +1,42 @@
+[
+ {
+  "w": "Useful",
+  "start": 0.201,
+  "end": 0.482
+ },
+ {
+  "w": "information,",
+  "start": 0.522,
+  "end": 1.023
+ },
+ {
+  "w": "not",
+  "start": 1.084,
+  "end": 1.244
+ },
+ {
+  "w": "failure.",
+  "start": 1.304,
+  "end": 1.625
+ },
+ {
+  "w": "Definitely",
+  "start": 1.706,
+  "end": 2.167
+ },
+ {
+  "w": "not",
+  "start": 2.267,
+  "end": 2.448
+ },
+ {
+  "w": "a",
+  "start": 2.468,
+  "end": 2.488
+ },
+ {
+  "w": "breakup.",
+  "start": 2.548,
+  "end": 2.91
+ }
+]

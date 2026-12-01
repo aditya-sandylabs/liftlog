@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Quest",
+  "start": 0.04,
+  "end": 0.301
+ },
+ {
+  "w": "log",
+  "start": 0.381,
+  "end": 0.581
+ },
+ {
+  "w": "loaded.",
+  "start": 0.661,
+  "end": 0.962
+ },
+ {
+  "w": "Consistency",
+  "start": 1.283,
+  "end": 1.844
+ },
+ {
+  "w": "gives",
+  "start": 1.924,
+  "end": 2.144
+ },
+ {
+  "w": "your",
+  "start": 2.184,
+  "end": 2.305
+ },
+ {
+  "w": "body",
+  "start": 2.365,
+  "end": 2.605
+ },
+ {
+  "w": "enough",
+  "start": 2.665,
+  "end": 2.906
+ },
+ {
+  "w": "useful",
+  "start": 3.046,
+  "end": 3.307
+ },
+ {
+  "w": "exposures",
+  "start": 3.367,
+  "end": 3.908
+ },
+ {
+  "w": "to",
+  "start": 3.948,
+  "end": 4.028
+ },
+ {
+  "w": "learn",
+  "start": 4.108,
+  "end": 4.329
+ },
+ {
+  "w": "and",
+  "start": 4.449,
+  "end": 4.549
+ },
+ {
+  "w": "adapt.",
+  "start": 4.569,
+  "end": 4.89
+ }
+]

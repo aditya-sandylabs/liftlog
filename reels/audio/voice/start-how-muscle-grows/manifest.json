@@ -1,0 +1,243 @@
+{
+ "voice": "Thoma",
+ "model": "Indic Parler-TTS (ai4bharat/indic-parler-tts via Apache-2.0 mirror naklitechie/indic-parler-tts), fp16 CUDA",
+ "prompt": "Thoma speaks in an upbeat, expressive and slightly playful tone at a slightly fast pace, with clear diction, like an energetic fitness coach cracking a joke. The recording is of very high quality, with the speaker's voice sounding clear and very close up, with no background noise.",
+ "seed": 42,
+ "retry_seeds": [
+  1042,
+  2042,
+  3042
+ ],
+ "sample_rate_wav": 44100,
+ "loudness": "per line -16 LUFS integrated, true peak <= -1.5 dBTP (mp3 64 kbps mono)",
+ "version": "v3",
+ "note": "Narration v3: 15 changed lines re-recorded 2026-11-28 with the identical prompt, generation settings and post-processing; 13 '(same)' lines keep their v2 clips (recorded: v2). Previous v2 clips of the changed lines are in v2/. Exceptions: signal-2 was generated from lowercase 'urgent' (all-caps URGENT was mangled on all 4 seeds; caption text unchanged, see tts_input); order-1 failed seeds 42-3042 and uses extra seed 4042.",
+ "lines": {
+  "hook-1": {
+   "text": "Bad news for every gym mirror selfie: lifting doesn't build your muscle.",
+   "file": "hook-1.mp3",
+   "duration_s": 4.22,
+   "words": "hook-1.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "hook-2": {
+   "text": "It just places the order. Like Swiggy. The cooking happens later.",
+   "file": "hook-2.mp3",
+   "duration_s": 3.87,
+   "words": "hook-2.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "signal-1": {
+   "text": "When a muscle pulls hard against resistance, it creates tension.",
+   "file": "signal-1.mp3",
+   "duration_s": 3.78,
+   "words": "signal-1.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "signal-2": {
+   "text": "And tension is the signal. Basically, your muscle getting a text marked URGENT.",
+   "file": "signal-2.mp3",
+   "duration_s": 4.24,
+   "words": "signal-2.words.json",
+   "seed": 42,
+   "recorded": "v3",
+   "tts_input": "And tension is the signal. Basically, your muscle getting a text marked urgent."
+  },
+  "signal-3": {
+   "text": "Light weight or heavy weight, both work, as long as the set gets genuinely hard and your form stays controlled.",
+   "file": "signal-3.mp3",
+   "duration_s": 5.69,
+   "words": "signal-3.words.json",
+   "seed": 2042,
+   "recorded": "v2"
+  },
+  "tap-prompt": {
+   "text": "Quick test. Which of these sets actually sends the signal?",
+   "file": "tap-prompt.mp3",
+   "duration_s": 3.12,
+   "words": "tap-prompt.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "tap-a": {
+   "text": "Twenty easy reps while discussing IPL? That's not a set. That's a social event.",
+   "file": "tap-a.mp3",
+   "duration_s": 4.65,
+   "words": "tap-a.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "tap-b": {
+   "text": "That's the one. Hard, slow, and still clean.",
+   "file": "tap-b.mp3",
+   "duration_s": 2.43,
+   "words": "tap-b.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "tap-c": {
+   "text": "Heavy, sure. But that lift looked like an uncle dancing at a wedding. Keep it controlled.",
+   "file": "tap-c.mp3",
+   "duration_s": 5.0,
+   "words": "tap-c.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "order-1": {
+   "text": "Order placed. Now comes the part nobody films for Instagram.",
+   "file": "order-1.mp3",
+   "duration_s": 3.77,
+   "words": "order-1.words.json",
+   "seed": 4042,
+   "recorded": "v3"
+  },
+  "order-2": {
+   "text": "The actual building happens later, during recovery.",
+   "file": "order-2.mp3",
+   "duration_s": 2.85,
+   "words": "order-2.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "drag-prompt": {
+   "text": "The repair crew has arrived, but they need supplies. Drag them in.",
+   "file": "drag-prompt.mp3",
+   "duration_s": 3.37,
+   "words": "drag-prompt.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "drag-food": {
+   "text": "Food. The crew does not work for free.",
+   "file": "drag-food.mp3",
+   "duration_s": 2.04,
+   "words": "drag-food.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "drag-sleep": {
+   "text": "Sleep. Yes, scrolling reels at two in the morning is working against you. Including this one.",
+   "file": "drag-sleep.mp3",
+   "duration_s": 5.0,
+   "words": "drag-sleep.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "drag-time": {
+   "text": "Time between hard sessions. Let them finish the job.",
+   "file": "drag-time.mp3",
+   "duration_s": 2.73,
+   "words": "drag-time.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "drag-soreness": {
+   "text": "More soreness? Nope. Limping down the stairs is not a progress report.",
+   "file": "drag-soreness.mp3",
+   "duration_s": 4.13,
+   "words": "drag-soreness.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "drag-done": {
+   "text": "Crew supplied. Repairs underway.",
+   "file": "drag-done.mp3",
+   "duration_s": 2.05,
+   "words": "drag-done.words.json",
+   "seed": 3042,
+   "recorded": "v2"
+  },
+  "adapt-1": {
+   "text": "Repeat that cycle, and the muscle can add a little working tissue.",
+   "file": "adapt-1.mp3",
+   "duration_s": 3.69,
+   "words": "adapt-1.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "adapt-2": {
+   "text": "Across many sessions. Not overnight. Not even after one heroic Monday.",
+   "file": "adapt-2.mp3",
+   "duration_s": 4.28,
+   "words": "adapt-2.words.json",
+   "seed": 1042,
+   "recorded": "v3"
+  },
+  "progress-1": {
+   "text": "Soon, the old challenge starts to feel easy. That's your cue.",
+   "file": "progress-1.mp3",
+   "duration_s": 3.5,
+   "words": "progress-1.words.json",
+   "seed": 1042,
+   "recorded": "v2"
+  },
+  "progress-2": {
+   "text": "Add one small, sensible challenge: one more clean rep, a little more weight, or better control.",
+   "file": "progress-2.mp3",
+   "duration_s": 5.29,
+   "words": "progress-2.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "progress-3": {
+   "text": "That's progressive overload. Not ego-lifting to impress the guy next to you.",
+   "file": "progress-3.mp3",
+   "duration_s": 4.21,
+   "words": "progress-3.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "monday-1": {
+   "text": "So, on Monday: log your weight and clean reps. Recover. Then improve one small thing.",
+   "file": "monday-1.mp3",
+   "duration_s": 5.15,
+   "words": "monday-1.words.json",
+   "seed": 2042,
+   "recorded": "v2"
+  },
+  "monday-2": {
+   "text": "Small upgrades. Boring? Yes. Working? Also yes.",
+   "file": "monday-2.mp3",
+   "duration_s": 2.95,
+   "words": "monday-2.words.json",
+   "seed": 2042,
+   "recorded": "v3"
+  },
+  "quiz-intro": {
+   "text": "Pop quiz. Relax, nobody's spotting you.",
+   "file": "quiz-intro.mp3",
+   "duration_s": 2.76,
+   "words": "quiz-intro.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "quiz-right": {
+   "text": "Correct. Look at you, actually listening.",
+   "file": "quiz-right.mp3",
+   "duration_s": 2.06,
+   "words": "quiz-right.words.json",
+   "seed": 42,
+   "recorded": "v3"
+  },
+  "quiz-wrong": {
+   "text": "Not quite. Here's why.",
+   "file": "quiz-wrong.mp3",
+   "duration_s": 1.65,
+   "words": "quiz-wrong.words.json",
+   "seed": 42,
+   "recorded": "v2"
+  },
+  "end-1": {
+   "text": "Signal. Recover. Repeat. Now go log that set.",
+   "file": "end-1.mp3",
+   "duration_s": 3.09,
+   "words": "end-1.words.json",
+   "seed": 1042,
+   "recorded": "v3"
+  }
+ },
+ "total_duration_s": 101.57
+}

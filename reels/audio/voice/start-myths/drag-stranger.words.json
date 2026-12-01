@@ -1,0 +1,72 @@
+[
+ {
+  "w": "A",
+  "start": 0.1,
+  "end": 0.12
+ },
+ {
+  "w": "confident",
+  "start": 0.181,
+  "end": 0.642
+ },
+ {
+  "w": "stranger",
+  "start": 0.702,
+  "end": 1.084
+ },
+ {
+  "w": "said",
+  "start": 1.164,
+  "end": 1.385
+ },
+ {
+  "w": "always?",
+  "start": 1.565,
+  "end": 1.927
+ },
+ {
+  "w": "Bounced.",
+  "start": 2.027,
+  "end": 2.388
+ },
+ {
+  "w": "That's",
+  "start": 2.81,
+  "end": 3.071
+ },
+ {
+  "w": "weak",
+  "start": 3.171,
+  "end": 3.352
+ },
+ {
+  "w": "evidence.",
+  "start": 3.432,
+  "end": 3.833
+ },
+ {
+  "w": "Confidence",
+  "start": 4.134,
+  "end": 4.636
+ },
+ {
+  "w": "is",
+  "start": 4.676,
+  "end": 4.757
+ },
+ {
+  "w": "not",
+  "start": 4.817,
+  "end": 4.977
+ },
+ {
+  "w": "a",
+  "start": 5.018,
+  "end": 5.038
+ },
+ {
+  "w": "citation.",
+  "start": 5.098,
+  "end": 5.539
+ }
+]

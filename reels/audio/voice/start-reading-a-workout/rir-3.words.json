@@ -1,0 +1,82 @@
+[
+ {
+  "w": "It's",
+  "start": 0.1,
+  "end": 0.261
+ },
+ {
+  "w": "an",
+  "start": 0.301,
+  "end": 0.381
+ },
+ {
+  "w": "estimate,",
+  "start": 0.482,
+  "end": 0.903
+ },
+ {
+  "w": "not",
+  "start": 1.184,
+  "end": 1.385
+ },
+ {
+  "w": "a",
+  "start": 1.505,
+  "end": 1.526
+ },
+ {
+  "w": "laboratory",
+  "start": 1.586,
+  "end": 2.088
+ },
+ {
+  "w": "reading.",
+  "start": 2.168,
+  "end": 2.489
+ },
+ {
+  "w": "Nobody",
+  "start": 2.911,
+  "end": 3.232
+ },
+ {
+  "w": "is",
+  "start": 3.292,
+  "end": 3.352
+ },
+ {
+  "w": "wiring",
+  "start": 3.412,
+  "end": 3.754
+ },
+ {
+  "w": "your",
+  "start": 3.794,
+  "end": 3.894
+ },
+ {
+  "w": "biceps",
+  "start": 3.954,
+  "end": 4.416
+ },
+ {
+  "w": "to",
+  "start": 4.456,
+  "end": 4.516
+ },
+ {
+  "w": "a",
+  "start": 4.577,
+  "end": 4.597
+ },
+ {
+  "w": "hospital",
+  "start": 4.637,
+  "end": 4.998
+ },
+ {
+  "w": "monitor.",
+  "start": 5.058,
+  "end": 5.4
+ }
+]

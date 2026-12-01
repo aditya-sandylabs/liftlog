@@ -1,0 +1,47 @@
+[
+ {
+  "w": "Expect",
+  "start": 0.1,
+  "end": 0.501
+ },
+ {
+  "w": "smoother",
+  "start": 0.562,
+  "end": 0.862
+ },
+ {
+  "w": "movement,",
+  "start": 0.903,
+  "end": 1.304
+ },
+ {
+  "w": "quick",
+  "start": 1.504,
+  "end": 1.685
+ },
+ {
+  "w": "strength",
+  "start": 1.745,
+  "end": 2.046
+ },
+ {
+  "w": "gains,",
+  "start": 2.106,
+  "end": 2.447
+ },
+ {
+  "w": "and",
+  "start": 2.587,
+  "end": 2.688
+ },
+ {
+  "w": "less",
+  "start": 2.748,
+  "end": 2.908
+ },
+ {
+  "w": "soreness.",
+  "start": 2.948,
+  "end": 3.35
+ }
+]

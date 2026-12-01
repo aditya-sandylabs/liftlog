@@ -1,0 +1,112 @@
+[
+ {
+  "w": "Advice",
+  "start": 0.08,
+  "end": 0.501
+ },
+ {
+  "w": "only",
+  "start": 0.621,
+  "end": 0.822
+ },
+ {
+  "w": "when",
+  "start": 0.882,
+  "end": 1.022
+ },
+ {
+  "w": "asked,",
+  "start": 1.223,
+  "end": 1.464
+ },
+ {
+  "w": "unless",
+  "start": 1.544,
+  "end": 1.824
+ },
+ {
+  "w": "there's",
+  "start": 1.864,
+  "end": 2.025
+ },
+ {
+  "w": "immediate",
+  "start": 2.065,
+  "end": 2.446
+ },
+ {
+  "w": "danger.",
+  "start": 2.466,
+  "end": 2.747
+ },
+ {
+  "w": "Unasked",
+  "start": 3.168,
+  "end": 3.508
+ },
+ {
+  "w": "form",
+  "start": 3.649,
+  "end": 3.849
+ },
+ {
+  "w": "tips?",
+  "start": 3.97,
+  "end": 4.25
+ },
+ {
+  "w": "That's",
+  "start": 4.611,
+  "end": 4.912
+ },
+ {
+  "w": "the",
+  "start": 4.932,
+  "end": 5.012
+ },
+ {
+  "w": "gym",
+  "start": 5.072,
+  "end": 5.253
+ },
+ {
+  "w": "version",
+  "start": 5.353,
+  "end": 5.694
+ },
+ {
+  "w": "of",
+  "start": 5.874,
+  "end": 5.994
+ },
+ {
+  "w": "a",
+  "start": 6.035,
+  "end": 6.055
+ },
+ {
+  "w": "wedding",
+  "start": 6.115,
+  "end": 6.395
+ },
+ {
+  "w": "relative",
+  "start": 6.736,
+  "end": 7.177
+ },
+ {
+  "w": "asking",
+  "start": 7.318,
+  "end": 7.618
+ },
+ {
+  "w": "your",
+  "start": 7.658,
+  "end": 7.779
+ },
+ {
+  "w": "salary.",
+  "start": 7.839,
+  "end": 8.16
+ }
+]

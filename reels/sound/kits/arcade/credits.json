@@ -1,0 +1,25 @@
+{
+ "music": {
+  "credit": "\"Keep your dream alive! (seamless loop)\" by congusbongus \u2014 OpenGameArt.org (CC0)",
+  "page": "https://opengameart.org/content/keep-your-dream-alive-seamless-loop",
+  "lufs": -16.2
+ },
+ "sources": {
+  "\"Keep your dream alive! (seamless loop)\" by congusbongus \u2014 OpenGameArt.org (CC0)": [
+   "Keep your dream alive! seamless.ogg"
+  ],
+  "BigSoundBank.com, Joseph Sardin (CC0 1.0)": [
+   "0425_nocturnal-insect-2.ogg"
+  ],
+  "Kenney.nl \u2014 digitalaudio pack (CC0 1.0)": [
+   "k_digitalaudio_powerUp1.ogg",
+   "k_digitalaudio_powerUp4.ogg"
+  ],
+  "Kenney.nl \u2014 musicjingles pack (CC0 1.0)": [
+   "k_musicjingles_jingles_NES00.ogg",
+   "k_musicjingles_jingles_NES09.ogg",
+   "k_musicjingles_jingles_NES12.ogg",
+   "k_musicjingles_jingles_NES14.ogg"
+  ]
+ }
+}

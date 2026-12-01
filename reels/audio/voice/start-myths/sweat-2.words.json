@@ -1,0 +1,82 @@
+[
+ {
+  "w": "Sweat",
+  "start": 0.1,
+  "end": 0.321
+ },
+ {
+  "w": "mainly",
+  "start": 0.401,
+  "end": 0.661
+ },
+ {
+  "w": "cools",
+  "start": 0.721,
+  "end": 0.982
+ },
+ {
+  "w": "you.",
+  "start": 1.002,
+  "end": 1.102
+ },
+ {
+  "w": "A",
+  "start": 1.563,
+  "end": 1.583
+ },
+ {
+  "w": "lower",
+  "start": 1.683,
+  "end": 1.924
+ },
+ {
+  "w": "scale",
+  "start": 1.964,
+  "end": 2.284
+ },
+ {
+  "w": "reading",
+  "start": 2.344,
+  "end": 2.625
+ },
+ {
+  "w": "after",
+  "start": 2.765,
+  "end": 3.026
+ },
+ {
+  "w": "a",
+  "start": 3.026,
+  "end": 3.046
+ },
+ {
+  "w": "sweaty",
+  "start": 3.126,
+  "end": 3.366
+ },
+ {
+  "w": "session",
+  "start": 3.446,
+  "end": 3.727
+ },
+ {
+  "w": "mostly",
+  "start": 3.827,
+  "end": 4.128
+ },
+ {
+  "w": "reflects",
+  "start": 4.248,
+  "end": 4.709
+ },
+ {
+  "w": "lost",
+  "start": 4.809,
+  "end": 5.089
+ },
+ {
+  "w": "fluid.",
+  "start": 5.129,
+  "end": 5.41
+ }
+]

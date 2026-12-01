@@ -1,0 +1,62 @@
+[
+ {
+  "w": "It",
+  "start": 0.121,
+  "end": 0.201
+ },
+ {
+  "w": "returns",
+  "start": 0.241,
+  "end": 0.603
+ },
+ {
+  "w": "when",
+  "start": 0.643,
+  "end": 0.764
+ },
+ {
+  "w": "you",
+  "start": 0.804,
+  "end": 0.904
+ },
+ {
+  "w": "drink.",
+  "start": 0.944,
+  "end": 1.186
+ },
+ {
+  "w": "Fat",
+  "start": 1.507,
+  "end": 1.728
+ },
+ {
+  "w": "change",
+  "start": 1.788,
+  "end": 2.07
+ },
+ {
+  "w": "depends",
+  "start": 2.11,
+  "end": 2.431
+ },
+ {
+  "w": "on",
+  "start": 2.492,
+  "end": 2.572
+ },
+ {
+  "w": "longer-term",
+  "start": 2.673,
+  "end": 3.235
+ },
+ {
+  "w": "energy",
+  "start": 3.376,
+  "end": 3.637
+ },
+ {
+  "w": "balance.",
+  "start": 3.738,
+  "end": 4.14
+ }
+]

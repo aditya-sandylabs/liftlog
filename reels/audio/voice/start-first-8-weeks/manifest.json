@@ -1,0 +1,266 @@
+{
+ "voice": "Thoma",
+ "model": "Indic Parler-TTS (ai4bharat/indic-parler-tts via Apache-2.0 mirror naklitechie/indic-parler-tts), fp16 CUDA",
+ "prompt": "Thoma speaks in an upbeat, expressive and slightly playful tone at a slightly fast pace, with clear diction, like an energetic fitness coach cracking a joke. The recording is of very high quality, with the speaker's voice sounding clear and very close up, with no background noise.",
+ "seed": 42,
+ "retry_seeds": [
+  1042,
+  2042,
+  3042
+ ],
+ "sample_rate_wav": 44100,
+ "loudness": "per line -16 LUFS integrated, true peak <= -1.5 dBTP (mp3 64 kbps mono)",
+ "version": "v1",
+ "note": "Narration v1 (batch 1), recorded 2026-12-01 from briefs/start-first-8-weeks.md as approved: main line text only (bracketed alternatives and (joke)/(correct) markers stripped). Identical prompt, generation settings, seeds, QC and post-processing to the pilot v3 (start-how-muscle-grows). Scripts: start-reading-a-workout/scripts/ (b1_common.py, gen_b1.py, run_gen_b1.sh, post_b1.py, reselect_b1.py), shared by all four batch-1 lessons. Extra seeds (all four standard seeds failed QC): drag-done 5042.",
+ "lines": {
+  "hook-1": {
+   "text": "Week one. New game. The controls feel like someone else's phone.",
+   "file": "hook-1.mp3",
+   "duration_s": 3.96,
+   "words": "hook-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "hook-2": {
+   "text": "Expect smoother movement, quick strength gains, and less soreness.",
+   "file": "hook-2.mp3",
+   "duration_s": 3.51,
+   "words": "hook-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "hook-3": {
+   "text": "The mirror may change more slowly. That does not erase real improvement.",
+   "file": "hook-3.mp3",
+   "duration_s": 3.71,
+   "words": "hook-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "driver-1": {
+   "text": "First, your nervous system learns.",
+   "file": "driver-1.mp3",
+   "duration_s": 1.63,
+   "words": "driver-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "driver-2": {
+   "text": "Your brain gets better at recruiting muscle, and at coordinating the setup, balance and path.",
+   "file": "driver-2.mp3",
+   "duration_s": 5.25,
+   "words": "driver-2.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "driver-3": {
+   "text": "Upgrading the driver before rebuilding the engine. Same car, you've just stopped stalling at signals.",
+   "file": "driver-3.mp3",
+   "duration_s": 5.53,
+   "words": "driver-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "driver-4": {
+   "text": "In an early study, neural factors explained more of the initial strength gain. Muscle growth contributed more later.",
+   "file": "driver-4.mp3",
+   "duration_s": 6.8,
+   "words": "driver-4.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "driver-5": {
+   "text": "That's a group pattern, not your personal timetable.",
+   "file": "driver-5.mp3",
+   "duration_s": 2.44,
+   "words": "driver-5.words.json",
+   "seed": 2042,
+   "recorded": "v1"
+  },
+  "sore-1": {
+   "text": "New exercises can leave you sore after the session.",
+   "file": "sore-1.mp3",
+   "duration_s": 2.96,
+   "words": "sore-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "sore-2": {
+   "text": "Repeating a familiar challenge often reduces that response.",
+   "file": "sore-2.mp3",
+   "duration_s": 3.26,
+   "words": "sore-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "sore-3": {
+   "text": "Less soreness doesn't mean it stopped working. It means you can sit cross-legged at family functions again.",
+   "file": "sore-3.mp3",
+   "duration_s": 6.5,
+   "words": "sore-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "swell-1": {
+   "text": "Early on, measured size can include temporary swelling from unfamiliar training.",
+   "file": "swell-1.mp3",
+   "duration_s": 4.33,
+   "words": "swell-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "swell-2": {
+   "text": "One pumped arm, one sore morning, or one tape measurement can't tell the whole story.",
+   "file": "swell-2.mp3",
+   "duration_s": 4.45,
+   "words": "swell-2.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "swell-3": {
+   "text": "Compare photos under similar conditions. Not tube light one week, and wedding lighting the next.",
+   "file": "swell-3.mp3",
+   "duration_s": 4.98,
+   "words": "swell-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-prompt": {
+   "text": "Week six. Bad sleep, a stressful week, and a messy session. Have you failed?",
+   "file": "tap-prompt.mp3",
+   "duration_s": 4.29,
+   "words": "tap-prompt.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-a": {
+   "text": "Rage-quit over one messy week? No. Sleep, stress and normal variation can move performance around.",
+   "file": "tap-a.mp3",
+   "duration_s": 5.69,
+   "words": "tap-a.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-b": {
+   "text": "Correct. One messy week isn't failure. Judge the trend across sessions.",
+   "file": "tap-b.mp3",
+   "duration_s": 4.27,
+   "words": "tap-b.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-c": {
+   "text": "Ditch the program after one bad week? That's breaking up over one late reply. Judge the trend across sessions.",
+   "file": "tap-c.mp3",
+   "duration_s": 6.65,
+   "words": "tap-c.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "newbie-1": {
+   "text": "Beginners often improve quickly, because nearly everything is new.",
+   "file": "newbie-1.mp3",
+   "duration_s": 3.63,
+   "words": "newbie-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "newbie-2": {
+   "text": "Later, the easy wins get smaller and progress slows. That's normal adaptation, not a broken program.",
+   "file": "newbie-2.mp3",
+   "duration_s": 5.33,
+   "words": "newbie-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "newbie-3": {
+   "text": "Don't compare your week eight with someone else's year eight. He's been playing since Dhoni had long hair.",
+   "file": "newbie-3.mp3",
+   "duration_s": 5.29,
+   "words": "newbie-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-prompt": {
+   "text": "Your real target is a habit. Load these power-ups into your quest log.",
+   "file": "drag-prompt.mp3",
+   "duration_s": 3.67,
+   "words": "drag-prompt.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-show": {
+   "text": "Showing up. You can't level up if you never load the game.",
+   "file": "drag-show.mp3",
+   "duration_s": 3.17,
+   "words": "drag-show.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-log": {
+   "text": "Logging the session. Weights, reps and technique notes. Now your progress has a save file.",
+   "file": "drag-log.mp3",
+   "duration_s": 4.63,
+   "words": "drag-log.words.json",
+   "seed": 3042,
+   "recorded": "v1"
+  },
+  "drag-practise": {
+   "text": "Practising a few repeatable exercises. Same moves, more chances to learn.",
+   "file": "drag-practise.mp3",
+   "duration_s": 4.49,
+   "words": "drag-practise.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-perfect": {
+   "text": "Be perfect? Bounced. Perfection mostly gives you reasons to skip Tuesday.",
+   "file": "drag-perfect.mp3",
+   "duration_s": 4.26,
+   "words": "drag-perfect.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-done": {
+   "text": "Quest log loaded. Consistency gives your body enough useful exposures to learn and adapt.",
+   "file": "drag-done.mp3",
+   "duration_s": 4.93,
+   "words": "drag-done.words.json",
+   "seed": 5042,
+   "recorded": "v1"
+  },
+  "quiz-intro": {
+   "text": "Boss round. Two questions. No cheat codes.",
+   "file": "quiz-intro.mp3",
+   "duration_s": 2.72,
+   "words": "quiz-intro.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "quiz-right": {
+   "text": "Correct. Achievement unlocked.",
+   "file": "quiz-right.mp3",
+   "duration_s": 1.55,
+   "words": "quiz-right.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "quiz-wrong": {
+   "text": "Not quite. Here's why.",
+   "file": "quiz-wrong.mp3",
+   "duration_s": 1.65,
+   "words": "quiz-wrong.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "end-1": {
+   "text": "Strength can rise before size. Keep showing up, and judge the trend.",
+   "file": "end-1.mp3",
+   "duration_s": 3.79,
+   "words": "end-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  }
+ },
+ "total_duration_s": 129.32
+}

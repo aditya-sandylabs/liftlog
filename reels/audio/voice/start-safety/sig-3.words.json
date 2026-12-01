@@ -1,0 +1,87 @@
+[
+ {
+  "w": "Sharp,",
+  "start": 0.08,
+  "end": 0.381
+ },
+ {
+  "w": "sudden",
+  "start": 0.622,
+  "end": 0.903
+ },
+ {
+  "w": "or",
+  "start": 0.963,
+  "end": 1.023
+ },
+ {
+  "w": "rapidly",
+  "start": 1.063,
+  "end": 1.384
+ },
+ {
+  "w": "worsening",
+  "start": 1.445,
+  "end": 1.826
+ },
+ {
+  "w": "pain?",
+  "start": 1.866,
+  "end": 2.047
+ },
+ {
+  "w": "A",
+  "start": 2.388,
+  "end": 2.408
+ },
+ {
+  "w": "joint",
+  "start": 2.528,
+  "end": 2.809
+ },
+ {
+  "w": "that",
+  "start": 2.849,
+  "end": 3.01
+ },
+ {
+  "w": "catches?",
+  "start": 3.05,
+  "end": 3.411
+ },
+ {
+  "w": "Feeling",
+  "start": 3.772,
+  "end": 4.073
+ },
+ {
+  "w": "faint",
+  "start": 4.133,
+  "end": 4.374
+ },
+ {
+  "w": "or",
+  "start": 4.454,
+  "end": 4.555
+ },
+ {
+  "w": "unwell?",
+  "start": 4.595,
+  "end": 4.876
+ },
+ {
+  "w": "Stop",
+  "start": 5.217,
+  "end": 5.478
+ },
+ {
+  "w": "and",
+  "start": 5.518,
+  "end": 5.618
+ },
+ {
+  "w": "reassess.",
+  "start": 5.658,
+  "end": 6.08
+ }
+]

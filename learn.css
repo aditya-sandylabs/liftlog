@@ -139,3 +139,23 @@
 @media(max-width:419px){.ln-compare{grid-template-columns:1fr}}
 @media(min-width:520px){.ln-main{padding-left:24px;padding-right:24px}}
 @media(prefers-reduced-motion:reduce){.ln-root,.ln-root *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+/* Live reel lesson view (lessons listed in learn/reels.json). The reel itself runs in an iframe
+   (build/reels/engine/embed.js), so none of its styles reach the app. Height = the phone screen
+   minus the Learn header (70), the reel bar (--ln-reel-bar, measured by learn.js; 44 = one line),
+   6 + 6 px gaps and the tab bar (~58). */
+.ln-main:has(.ln-lesson-reel){padding-top:6px}
+.ln-reel-bar{display:flex;align-items:center;gap:10px;margin:0 0 6px;min-height:44px}
+.ln-reel-head{flex:1;min-width:0}
+.ln-reel-head .ln-path-eyebrow{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ln-title.ln-reel-title{font-size:1rem;line-height:1.3;letter-spacing:-.01em;margin:0;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ln-reel-switch{flex:none;min-height:44px;padding:9px 13px;border:1px solid var(--accent);border-radius:12px;background:var(--accent-soft);font-size:.86rem!important;font-weight:700!important;line-height:1.3;text-decoration:underline;text-underline-offset:3px}
+.ln-reel{position:relative;margin:0 -16px;height:clamp(440px,calc(100dvh - 142px - var(--ln-reel-bar,44px) - env(safe-area-inset-bottom)),860px);background:var(--surface2);overflow:hidden}
+.ln-reel-frame{display:block;width:100%;height:100%;border:0}
+.ln-reel-loading{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:var(--muted);font-size:.9rem}
+.ln-reel-ready .ln-reel-loading{display:none}
+.ln-lesson-reel .ln-complete{margin:16px 0}
+.ln-lesson-reel .ln-prevnext{margin-top:16px}
+.ln-reel-back{margin:0 0 16px}
+.ln-reel-back .ln-reel-switch{width:100%}
+.ln-reel-failed{font-size:.85rem;color:var(--muted);margin:0 0 8px}
+@media(min-width:462px){.ln-reel{margin:0 auto;max-width:430px;border-radius:16px;border:1px solid var(--border)}}

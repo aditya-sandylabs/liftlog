@@ -1,0 +1,57 @@
+[
+ {
+  "w": "Correct.",
+  "start": 0.02,
+  "end": 0.361
+ },
+ {
+  "w": "One",
+  "start": 0.722,
+  "end": 0.882
+ },
+ {
+  "w": "messy",
+  "start": 0.922,
+  "end": 1.163
+ },
+ {
+  "w": "week",
+  "start": 1.243,
+  "end": 1.403
+ },
+ {
+  "w": "isn't",
+  "start": 1.504,
+  "end": 1.744
+ },
+ {
+  "w": "failure.",
+  "start": 1.804,
+  "end": 2.125
+ },
+ {
+  "w": "Judge",
+  "start": 2.546,
+  "end": 2.807
+ },
+ {
+  "w": "the",
+  "start": 2.947,
+  "end": 3.027
+ },
+ {
+  "w": "trend",
+  "start": 3.107,
+  "end": 3.348
+ },
+ {
+  "w": "across",
+  "start": 3.408,
+  "end": 3.689
+ },
+ {
+  "w": "sessions.",
+  "start": 3.729,
+  "end": 4.11
+ }
+]

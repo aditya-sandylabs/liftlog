@@ -1,0 +1,57 @@
+[
+ {
+  "w": "Two",
+  "start": 0.06,
+  "end": 0.201
+ },
+ {
+  "w": "questions.",
+  "start": 0.261,
+  "end": 0.722
+ },
+ {
+  "w": "Please",
+  "start": 1.063,
+  "end": 1.364
+ },
+ {
+  "w": "don't",
+  "start": 1.404,
+  "end": 1.625
+ },
+ {
+  "w": "forward",
+  "start": 1.685,
+  "end": 2.006
+ },
+ {
+  "w": "the",
+  "start": 2.046,
+  "end": 2.106
+ },
+ {
+  "w": "answers",
+  "start": 2.166,
+  "end": 2.507
+ },
+ {
+  "w": "to",
+  "start": 2.527,
+  "end": 2.608
+ },
+ {
+  "w": "the",
+  "start": 2.648,
+  "end": 2.708
+ },
+ {
+  "w": "family",
+  "start": 2.748,
+  "end": 3.029
+ },
+ {
+  "w": "group.",
+  "start": 3.089,
+  "end": 3.29
+ }
+]

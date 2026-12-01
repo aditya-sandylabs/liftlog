@@ -1,0 +1,37 @@
+[
+ {
+  "w": "This",
+  "start": 0.141,
+  "end": 0.301
+ },
+ {
+  "w": "is",
+  "start": 0.341,
+  "end": 0.442
+ },
+ {
+  "w": "general",
+  "start": 0.522,
+  "end": 0.863
+ },
+ {
+  "w": "education,",
+  "start": 0.923,
+  "end": 1.385
+ },
+ {
+  "w": "not",
+  "start": 1.686,
+  "end": 1.867
+ },
+ {
+  "w": "medical",
+  "start": 1.927,
+  "end": 2.208
+ },
+ {
+  "w": "advice.",
+  "start": 2.248,
+  "end": 2.65
+ }
+]

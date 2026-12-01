@@ -1,0 +1,250 @@
+{
+ "voice": "Thoma",
+ "model": "Indic Parler-TTS (ai4bharat/indic-parler-tts via Apache-2.0 mirror naklitechie/indic-parler-tts), fp16 CUDA",
+ "prompt": "Thoma speaks in an upbeat, expressive and slightly playful tone at a slightly fast pace, with clear diction, like an energetic fitness coach cracking a joke. The recording is of very high quality, with the speaker's voice sounding clear and very close up, with no background noise.",
+ "seed": 42,
+ "retry_seeds": [
+  1042,
+  2042,
+  3042
+ ],
+ "sample_rate_wav": 44100,
+ "loudness": "per line -16 LUFS integrated, true peak <= -1.5 dBTP (mp3 64 kbps mono)",
+ "version": "v1",
+ "note": "Narration v1 (batch 1), recorded 2026-12-01 from briefs/start-myths.md as approved: main line text only (bracketed alternatives and (joke)/(correct) markers stripped). Identical prompt, generation settings, seeds, QC and post-processing to the pilot v3 (start-how-muscle-grows). Scripts: start-reading-a-workout/scripts/ (b1_common.py, gen_b1.py, run_gen_b1.sh, post_b1.py, reselect_b1.py), shared by all four batch-1 lessons. Extra seeds (all four standard seeds failed QC): rogues-1 4042, tap-prompt 5042, drag-evidence 4042.",
+ "lines": {
+  "hook-1": {
+   "text": "Gym myths spread faster than good-morning forwards on the family WhatsApp group.",
+   "file": "hook-1.mp3",
+   "duration_s": 4.35,
+   "words": "hook-1.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "hook-2": {
+   "text": "Most myths contain one small truth, stretched far too wide.",
+   "file": "hook-2.mp3",
+   "duration_s": 3.28,
+   "words": "hook-2.words.json",
+   "seed": 2042,
+   "recorded": "v1"
+  },
+  "crunch-1": {
+   "text": "Hundreds of crunches for belly fat? Crunches can train abdominal endurance.",
+   "file": "crunch-1.mp3",
+   "duration_s": 4.22,
+   "words": "crunch-1.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "crunch-2": {
+   "text": "But they don't let you choose where fat leaves.",
+   "file": "crunch-2.mp3",
+   "duration_s": 2.09,
+   "words": "crunch-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "crunch-3": {
+   "text": "Fat loss isn't a delivery app. You don't get to pick the address.",
+   "file": "crunch-3.mp3",
+   "duration_s": 3.39,
+   "words": "crunch-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "sweat-1": {
+   "text": "More sweat, more fat loss? Then a Delhi summer would be a fitness plan.",
+   "file": "sweat-1.mp3",
+   "duration_s": 3.89,
+   "words": "sweat-1.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "sweat-2": {
+   "text": "Sweat mainly cools you. A lower scale reading after a sweaty session mostly reflects lost fluid.",
+   "file": "sweat-2.mp3",
+   "duration_s": 5.49,
+   "words": "sweat-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "sweat-3": {
+   "text": "It returns when you drink. Fat change depends on longer-term energy balance.",
+   "file": "sweat-3.mp3",
+   "duration_s": 4.24,
+   "words": "sweat-3.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "rogues-1": {
+   "text": "Light weights tone? Toned usually means some muscle, with less fat covering it.",
+   "file": "rogues-1.mp3",
+   "duration_s": 3.98,
+   "words": "rogues-1.words.json",
+   "seed": 4042,
+   "recorded": "v1"
+  },
+  "rogues-2": {
+   "text": "Muscle turns into fat? They're different tissues. One did not transform into the other.",
+   "file": "rogues-2.mp3",
+   "duration_s": 4.68,
+   "words": "rogues-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "rogues-3": {
+   "text": "Lifting makes women bulky? That look needs sustained training, not accidental contact with a dumbbell.",
+   "file": "rogues-3.mp3",
+   "duration_s": 5.81,
+   "words": "rogues-3.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "rogues-4": {
+   "text": "Lifting stunts teenagers? Properly designed, supervised resistance training is supported for young people.",
+   "file": "rogues-4.mp3",
+   "duration_s": 5.93,
+   "words": "rogues-4.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "pain-1": {
+   "text": "The loudest myth: no pain, no gain. Usually printed on a vest two sizes too small.",
+   "file": "pain-1.mp3",
+   "duration_s": 5.3,
+   "words": "pain-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "pain-2": {
+   "text": "Hard effort can burn, and unfamiliar training can cause soreness later.",
+   "file": "pain-2.mp3",
+   "duration_s": 3.87,
+   "words": "pain-2.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "pain-3": {
+   "text": "But sharp or worsening pain is not a growth target. Muscle damage is not required to build muscle.",
+   "file": "pain-3.mp3",
+   "duration_s": 5.26,
+   "words": "pain-3.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-prompt": {
+   "text": "Your turn. Two of these can come with hard training. Which one doesn't belong?",
+   "file": "tap-prompt.mp3",
+   "duration_s": 3.82,
+   "words": "tap-prompt.words.json",
+   "seed": 5042,
+   "recorded": "v1"
+  },
+  "tap-a": {
+   "text": "That burn is just hard effort. Your muscles are complaining, not filing a police report.",
+   "file": "tap-a.mp3",
+   "duration_s": 4.83,
+   "words": "tap-a.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "tap-b": {
+   "text": "Right. Sharp or worsening pain is not a growth target.",
+   "file": "tap-b.mp3",
+   "duration_s": 3.16,
+   "words": "tap-b.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "tap-c": {
+   "text": "Unfamiliar training can cause soreness later. Still not a scoreboard, but it's not the odd one out.",
+   "file": "tap-c.mp3",
+   "duration_s": 5.66,
+   "words": "tap-c.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-prompt": {
+   "text": "Each observation behind a myth is real. The conclusion attached to it is the problem. So load the myth detector.",
+   "file": "drag-prompt.mp3",
+   "duration_s": 6.1,
+   "words": "drag-prompt.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "drag-claim": {
+   "text": "What exactly is being claimed? Pin it down.",
+   "file": "drag-claim.mp3",
+   "duration_s": 2.53,
+   "words": "drag-claim.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "drag-explain": {
+   "text": "What else could explain the result? Like lost water on the scale.",
+   "file": "drag-explain.mp3",
+   "duration_s": 3.45,
+   "words": "drag-explain.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-evidence": {
+   "text": "Does good evidence support the conclusion? Like logged weight improving over time.",
+   "file": "drag-evidence.mp3",
+   "duration_s": 4.11,
+   "words": "drag-evidence.words.json",
+   "seed": 4042,
+   "recorded": "v1"
+  },
+  "drag-stranger": {
+   "text": "A confident stranger said always? Bounced. That's weak evidence. Confidence is not a citation.",
+   "file": "drag-stranger.mp3",
+   "duration_s": 5.72,
+   "words": "drag-stranger.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "drag-done": {
+   "text": "Detector loaded. Your eyebrows may rise. That is a feature.",
+   "file": "drag-done.mp3",
+   "duration_s": 3.62,
+   "words": "drag-done.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "quiz-intro": {
+   "text": "Two questions. Please don't forward the answers to the family group.",
+   "file": "quiz-intro.mp3",
+   "duration_s": 3.41,
+   "words": "quiz-intro.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "quiz-right": {
+   "text": "Correct. Another myth has left the chat.",
+   "file": "quiz-right.mp3",
+   "duration_s": 2.24,
+   "words": "quiz-right.words.json",
+   "seed": 1042,
+   "recorded": "v1"
+  },
+  "quiz-wrong": {
+   "text": "Not quite. Here's why.",
+   "file": "quiz-wrong.mp3",
+   "duration_s": 1.65,
+   "words": "quiz-wrong.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  },
+  "end-1": {
+   "text": "You can't pick where fat leaves, and training doesn't require misery. Progress gradually, and judge trends over time.",
+   "file": "end-1.mp3",
+   "duration_s": 6.69,
+   "words": "end-1.words.json",
+   "seed": 42,
+   "recorded": "v1"
+  }
+ },
+ "total_duration_s": 122.77
+}

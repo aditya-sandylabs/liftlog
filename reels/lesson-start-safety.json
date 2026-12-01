@@ -1,0 +1,546 @@
+{
+  "schema": "liftlog-reel-lesson/1",
+  "id": "start-safety",
+  "source": "learn/start.json#start-safety",
+  "title": "Training safely and *gym basics*",
+  "startTag": "Live lesson · about 2 min",
+  "lede": "Your safety briefing. Tap and drag when the crew asks.",
+  "readHref": "#read",
+  "voice": {
+    "manifest": "audio/voice/start-safety/manifest.json",
+    "name": "Thoma (Indic Parler-TTS)",
+    "gap": 0.3,
+    "tail": 0.6
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "scene",
+      "label": "Welcome aboard",
+      "captions": [
+        {
+          "line": "hook-1",
+          "text": "Welcome aboard. Unlike on a flight, please actually watch this safety briefing."
+        },
+        {
+          "line": "hook-2",
+          "text": "Control the load, check the equipment, pay attention to pain, and leave the space ready."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "hook-1",
+          "hook-2"
+        ],
+        "moments": {
+          "chime": {
+            "line": "hook-1",
+            "word": "Welcome"
+          },
+          "load": {
+            "line": "hook-2",
+            "word": "load"
+          },
+          "equipment": {
+            "line": "hook-2",
+            "word": "equipment"
+          },
+          "pain": {
+            "line": "hook-2",
+            "word": "pain"
+          },
+          "ready": {
+            "line": "hook-2",
+            "word": "ready"
+          }
+        }
+      },
+      "gags": {
+        "watch": {
+          "line": "hook-1",
+          "word": "watch"
+        }
+      }
+    },
+    {
+      "id": "signals",
+      "kind": "scene",
+      "label": "Your warning lights",
+      "captions": [
+        {
+          "line": "sig-1",
+          "text": "Warning lights first. Effort is not the same as pain."
+        },
+        {
+          "line": "sig-2",
+          "text": "Tired, shaky or warm muscles, and breathing that settles when you stop? Common training effort."
+        },
+        {
+          "line": "sig-3",
+          "text": "Sharp, sudden or rapidly worsening pain? A joint that catches? Feeling faint or unwell? Stop and reassess."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "sig-1",
+          "sig-2",
+          "sig-3"
+        ],
+        "moments": {
+          "effort": {
+            "line": "sig-1",
+            "word": "Effort"
+          },
+          "shaky": {
+            "line": "sig-2",
+            "word": "shaky"
+          },
+          "settles": {
+            "line": "sig-2",
+            "word": "settles"
+          },
+          "green": {
+            "line": "sig-2",
+            "word": "effort"
+          },
+          "sharp": {
+            "line": "sig-3",
+            "word": "Sharp"
+          },
+          "catches": {
+            "line": "sig-3",
+            "word": "catches"
+          },
+          "faint": {
+            "line": "sig-3",
+            "word": "faint"
+          },
+          "stop": {
+            "line": "sig-3",
+            "word": "Stop"
+          }
+        }
+      }
+    },
+    {
+      "id": "pain-info",
+      "kind": "scene",
+      "label": "Not a test of character",
+      "captions": [
+        {
+          "line": "pain-1",
+          "text": "Pain is information, not a test of character."
+        },
+        {
+          "line": "pain-2",
+          "text": "Don't force one more just to prove toughness. The gym mirror is not clapping."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "pain-1",
+          "pain-2"
+        ],
+        "moments": {
+          "info": {
+            "line": "pain-1",
+            "word": "information"
+          },
+          "medal": {
+            "line": "pain-2",
+            "word": "toughness"
+          }
+        }
+      },
+      "gags": {
+        "mirror": {
+          "line": "pain-2",
+          "word": "clapping"
+        }
+      }
+    },
+    {
+      "id": "exits",
+      "kind": "scene",
+      "label": "Locate your nearest exit",
+      "captions": [
+        {
+          "line": "exits-1",
+          "text": "Now, locate your nearest exit. Here, it's called the safety setup."
+        },
+        {
+          "line": "exits-2",
+          "text": "Ask gym staff to show you, then test it with an empty bar."
+        },
+        {
+          "line": "exits-3",
+          "text": "The supports should clear your normal movement, and catch the bar before it can trap you."
+        },
+        {
+          "line": "exits-4",
+          "text": "Bench pressing? Confirm your chest and neck are protected, or use a different setup."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "exits-1",
+          "exits-2",
+          "exits-3",
+          "exits-4"
+        ],
+        "moments": {
+          "exit": {
+            "line": "exits-1",
+            "word": "exit"
+          },
+          "staff": {
+            "line": "exits-2",
+            "word": "staff"
+          },
+          "empty": {
+            "line": "exits-2",
+            "word": "empty"
+          },
+          "clear": {
+            "line": "exits-3",
+            "word": "clear"
+          },
+          "catch": {
+            "line": "exits-3",
+            "word": "catch"
+          },
+          "trap": {
+            "line": "exits-3",
+            "word": "trap"
+          },
+          "bench": {
+            "line": "exits-4",
+            "word": "Bench"
+          },
+          "chest": {
+            "line": "exits-4",
+            "word": "chest"
+          },
+          "neck": {
+            "line": "exits-4",
+            "word": "neck"
+          }
+        }
+      },
+      "gags": {
+        "setup": {
+          "line": "exits-1",
+          "word": "setup"
+        }
+      }
+    },
+    {
+      "id": "drag-checklist",
+      "kind": "drag",
+      "label": "Your turn",
+      "prompt": "*Pre-set* checklist",
+      "target": "the bench",
+      "hint": "Drag each check onto {target} — or tap it, then tap {target}.",
+      "hintSelected": "Now tap {target} to add it.",
+      "hintPickFirst": "Pick a check first, then tap {target}.",
+      "tokens": [
+        {
+          "id": "area",
+          "label": "Clear & check the area",
+          "accept": true,
+          "feedback": "Area clear. No loose plates, bags or bottles, and the bench and attachments are secure.",
+          "line": "drag-area"
+        },
+        {
+          "id": "test",
+          "label": "Test the safety setup, empty bar",
+          "accept": true,
+          "feedback": "Safety setup tested with an empty bar. Exits confirmed.",
+          "line": "drag-test"
+        },
+        {
+          "id": "spotter",
+          "label": "Spotter? Agree the plan first",
+          "accept": true,
+          "feedback": "Spotter plan agreed before the lift, including when they should touch the weight.",
+          "line": "drag-spotter"
+        },
+        {
+          "id": "weight",
+          "label": "A weight you can control",
+          "accept": true,
+          "feedback": "A weight you can control through the planned movement.",
+          "line": "drag-weight"
+        },
+        {
+          "id": "heaviest",
+          "label": "Heaviest weight in the room",
+          "accept": false,
+          "feedback": "Bounced. Pick a weight you can control. The heaviest dumbbell is not a personality.",
+          "line": "drag-heaviest"
+        }
+      ],
+      "doneFeedback": "Checks done.",
+      "skipFeedback": "Clear the area, test the setup empty, agree the spotter plan, choose a controllable weight.",
+      "outro": {
+        "line": "drag-done",
+        "text": "Checks done. At the end, return the weight securely before you relax. The set isn't finished while the equipment is still moving.",
+        "duration": 3
+      },
+      "voice": {
+        "prompt": "drag-prompt",
+        "done": "drag-done"
+      },
+      "gags": {
+        "personality": {
+          "line": "drag-heaviest",
+          "word": "personality"
+        }
+      }
+    },
+    {
+      "id": "tap-room",
+      "kind": "tap",
+      "label": "Your turn",
+      "prompt": "Which one *breaks the room rules*?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Asking “Are you using this?” before taking it",
+          "correct": false,
+          "feedback": "That's not breaking the rules. That's manners, the rarest equipment in any gym.",
+          "line": "tap-a"
+        },
+        {
+          "id": "b",
+          "text": "Filming your set in the walkway",
+          "correct": true,
+          "feedback": "That's the one. Filming shouldn't block shared space. The walkway is not your film set.",
+          "line": "tap-b"
+        },
+        {
+          "id": "c",
+          "text": "Reracking your dumbbells",
+          "correct": false,
+          "feedback": "Reracking is the rule, not the crime. Plates and dumbbells go back where they belong.",
+          "line": "tap-c"
+        }
+      ],
+      "skipFeedback": "Answer: B. That's the one. Filming shouldn't block shared space. The walkway is not your film set.",
+      "skipPrefix": "Answer: B.",
+      "advanceAfter": 2.6,
+      "voice": {
+        "prompt": "tap-prompt"
+      },
+      "gags": {
+        "manners": {
+          "line": "tap-a",
+          "word": "rarest"
+        },
+        "film": {
+          "line": "tap-b",
+          "word": "film"
+        }
+      }
+    },
+    {
+      "id": "room",
+      "kind": "scene",
+      "label": "Tidy up your toys",
+      "captions": [
+        {
+          "line": "room-1",
+          "text": "Room rules: rerack your weights, wipe off any sweat, and give lifters their space."
+        },
+        {
+          "line": "room-2",
+          "text": "Advice only when asked, unless there's immediate danger. Unasked form tips? That's the gym version of a wedding relative asking your salary."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "room-1",
+          "room-2"
+        ],
+        "moments": {
+          "rerack": {
+            "line": "room-1",
+            "word": "rerack"
+          },
+          "wipe": {
+            "line": "room-1",
+            "word": "wipe"
+          },
+          "space": {
+            "line": "room-1",
+            "word": "space"
+          },
+          "asked": {
+            "line": "room-2",
+            "word": "asked"
+          },
+          "danger": {
+            "line": "room-2",
+            "word": "danger"
+          },
+          "tips": {
+            "line": "room-2",
+            "word": "Unasked"
+          },
+          "wedding": {
+            "line": "room-2",
+            "word": "wedding"
+          }
+        }
+      },
+      "gags": {
+        "salary": {
+          "line": "room-2",
+          "word": "salary"
+        }
+      }
+    },
+    {
+      "id": "help",
+      "kind": "scene",
+      "label": "When to get help",
+      "captions": [
+        {
+          "line": "help-1",
+          "text": "Seek urgent help for a serious injury or severe symptoms."
+        },
+        {
+          "line": "help-2",
+          "text": "Pain that's persistent, worsening, keeps returning or limits normal movement deserves a professional assessment."
+        },
+        {
+          "line": "help-3",
+          "text": "This is general education, not medical advice."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "help-1",
+          "help-2",
+          "help-3"
+        ],
+        "moments": {
+          "urgent": {
+            "line": "help-1",
+            "word": "urgent"
+          },
+          "persistent": {
+            "line": "help-2",
+            "word": "persistent"
+          },
+          "returning": {
+            "line": "help-2",
+            "word": "returning"
+          },
+          "door": {
+            "line": "help-2",
+            "word": "assessment"
+          },
+          "edu": {
+            "line": "help-3",
+            "word": "education"
+          }
+        }
+      }
+    },
+    {
+      "id": "quiz",
+      "kind": "quiz",
+      "label": "Before landing",
+      "voice": {
+        "intro": "quiz-intro",
+        "right": "quiz-right",
+        "wrong": "quiz-wrong"
+      },
+      "captions": [
+        {
+          "line": "quiz-intro",
+          "text": "Two questions before landing. Seatbelts on."
+        }
+      ],
+      "gags": {
+        "seatbelt": {
+          "line": "quiz-intro",
+          "word": "Seatbelts"
+        },
+        "landing": {
+          "line": "quiz-right",
+          "word": "landing"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "label": "Takeaways",
+      "voice": {
+        "lines": [
+          "end-1"
+        ],
+        "lead": 0.9
+      },
+      "captions": [
+        {
+          "line": "end-1",
+          "text": "Effort is fine. Sharp pain means stop. Set up first, and leave the room ready. Thank you for flying safely."
+        }
+      ],
+      "gags": {
+        "flying": {
+          "line": "end-1",
+          "word": "flying"
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A rep causes sudden sharp pain in your shoulder. What should you do first?",
+      "options": [
+        "Stop the set and reassess the movement",
+        "Finish every planned rep before checking it",
+        "Add weight so the joint feels more stable"
+      ],
+      "answer": 0,
+      "why": "Sudden sharp pain is a warning to stop. You can then reduce, modify or end the exercise and seek help when needed."
+    },
+    {
+      "q": "Before a hard barbell set in a rack, what is the safest preparation?",
+      "options": [
+        "Leave the pins low so they never touch the bar",
+        "Set the pins and plan how to end the set",
+        "Ask for a spotter but never agree when they should help"
+      ],
+      "answer": 1,
+      "why": "A prepared rack and clear plan give you a controlled place to put the bar if the rep does not finish."
+    }
+  ],
+  "takeaways": [
+    "Hard muscular effort can be normal, while sharp or worsening pain is a reason to stop.",
+    "Have staff show the safety setup, test it with an empty bar and plan how each loaded set ends.",
+    "Rerack equipment, respect other lifters' space and leave shared equipment usable.",
+    "Persistent, severe or worrying symptoms should be assessed by a qualified professional."
+  ],
+  "sources": [
+    {
+      "short": "ACSM 2009 progression models",
+      "label": "American College of Sports Medicine (2009) — progression models in resistance training",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+    },
+    {
+      "short": "Faigenbaum et al. 2009 (NSCA)",
+      "label": "Faigenbaum AD et al. (2009) NSCA position statement — supervised youth resistance training",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19620931/"
+    },
+    {
+      "short": "NIAMS sports injuries",
+      "label": "NIAMS — sports injuries: diagnosis, treatment and steps to take",
+      "url": "https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take"
+    }
+  ]
+}

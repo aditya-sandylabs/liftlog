@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LiftLog live lesson</title>
+<link rel="icon" href="data:,">
+<style>
+  /* EMBED frame page — what the LiftLog app puts in an <iframe> (see embed.js / README "Embedding").
+     Shown only while loading; the skin's CSS takes over html/body once it loads. */
+  html,body{margin:0;height:100%;background:transparent}
+  #reelBoot{font:600 15px/1.4 system-ui,sans-serif;padding:24px;color:#777;text-align:center}
+</style>
+</head>
+<body>
+<p id="reelBoot">Loading lesson…</p>
+<!-- Shared GSAP 3.13 + Draggable. build/reels/ship_reels.mjs rewrites "vendor/" to "vendor/"
+     in the shipped copy (and fails if it can't). Keep both src attributes on this exact prefix. -->
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/Draggable.min.js"></script>
+<script src="sound.js"></script>
+<script src="kits/synth.js"></script>
+<script src="kits/sprite.js"></script>
+<script src="player.js"></script>
+<!-- embed-frame.js: loads ?lesson=<id>&skin=<style>, starts the player into this page and talks to the
+     host page (ready / beat / quiz / read / error messages, freeze/thaw/teardown). -->
+<script src="embed-frame.js"></script>
+</body>
+</html>

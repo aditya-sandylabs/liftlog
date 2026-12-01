@@ -1,0 +1,32 @@
+[
+ {
+  "w": "Two",
+  "start": 0.06,
+  "end": 0.202
+ },
+ {
+  "w": "quick",
+  "start": 0.262,
+  "end": 0.423
+ },
+ {
+  "w": "questions.",
+  "start": 0.464,
+  "end": 0.887
+ },
+ {
+  "w": "Calculators",
+  "start": 0.988,
+  "end": 1.613
+ },
+ {
+  "w": "not",
+  "start": 1.694,
+  "end": 1.875
+ },
+ {
+  "w": "allowed.",
+  "start": 1.976,
+  "end": 2.279
+ }
+]

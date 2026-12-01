@@ -1,0 +1,57 @@
+[
+ {
+  "w": "Hard",
+  "start": 0.06,
+  "end": 0.321
+ },
+ {
+  "w": "effort",
+  "start": 0.441,
+  "end": 0.702
+ },
+ {
+  "w": "can",
+  "start": 0.762,
+  "end": 0.882
+ },
+ {
+  "w": "burn,",
+  "start": 0.962,
+  "end": 1.183
+ },
+ {
+  "w": "and",
+  "start": 1.343,
+  "end": 1.444
+ },
+ {
+  "w": "unfamiliar",
+  "start": 1.524,
+  "end": 2.025
+ },
+ {
+  "w": "training",
+  "start": 2.065,
+  "end": 2.406
+ },
+ {
+  "w": "can",
+  "start": 2.486,
+  "end": 2.627
+ },
+ {
+  "w": "cause",
+  "start": 2.707,
+  "end": 2.988
+ },
+ {
+  "w": "soreness",
+  "start": 3.068,
+  "end": 3.429
+ },
+ {
+  "w": "later.",
+  "start": 3.529,
+  "end": 3.79
+ }
+]

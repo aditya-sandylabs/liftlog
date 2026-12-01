@@ -1,0 +1,42 @@
+[
+ {
+  "w": "Repeating",
+  "start": 0.101,
+  "end": 0.503
+ },
+ {
+  "w": "a",
+  "start": 0.523,
+  "end": 0.543
+ },
+ {
+  "w": "familiar",
+  "start": 0.604,
+  "end": 0.946
+ },
+ {
+  "w": "challenge",
+  "start": 1.006,
+  "end": 1.409
+ },
+ {
+  "w": "often",
+  "start": 1.731,
+  "end": 1.952
+ },
+ {
+  "w": "reduces",
+  "start": 1.992,
+  "end": 2.415
+ },
+ {
+  "w": "that",
+  "start": 2.455,
+  "end": 2.616
+ },
+ {
+  "w": "response.",
+  "start": 2.656,
+  "end": 3.139
+ }
+]

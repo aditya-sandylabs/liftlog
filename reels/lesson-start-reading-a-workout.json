@@ -1,0 +1,309 @@
+{
+  "schema": "liftlog-reel-lesson/1",
+  "id": "start-reading-a-workout",
+  "source": "learn/start.json#start-reading-a-workout",
+  "title": "Sets, reps, rest and RIR: *reading a workout*",
+  "startTag": "Live lesson · about 2 min",
+  "lede": "Watch the notebook decode the line. Tap and drag when Buddy needs you.",
+  "readHref": "#read",
+  "voice": {
+    "manifest": "audio/voice/start-reading-a-workout/manifest.json",
+    "name": "Thoma (Indic Parler-TTS)",
+    "gap": 0.3,
+    "tail": 0.6
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "scene",
+      "label": "The exam paper",
+      "captions": [
+        { "line": "hook-1", "text": "Your plan has a line like this. It looks like a board exam question." },
+        { "line": "hook-2", "text": "Relax. It's a short set of *instructions*, not a maths exam. Let's decode it." }
+      ],
+      "voice": {
+        "lines": ["hook-1", "hook-2"],
+        "moments": {
+          "line": { "line": "hook-1", "word": "line" },
+          "relax": { "line": "hook-2", "word": "Relax" },
+          "flip": { "line": "hook-2", "word": "instructions" },
+          "decode": { "line": "hook-2", "word": "decode" }
+        }
+      },
+      "gags": {
+        "exam": { "line": "hook-1", "word": "exam" }
+      }
+    },
+    {
+      "id": "reps",
+      "kind": "scene",
+      "label": "Eight to ten",
+      "captions": [
+        { "line": "reps-1", "text": "First, pick a weight you expect to lift for eight to ten reps, cleanly." },
+        { "line": "reps-2", "text": "One *repetition* is one complete movement." },
+        { "line": "reps-3", "text": "Stop inside the range when you estimate that two clean reps remain." }
+      ],
+      "voice": {
+        "lines": ["reps-1", "reps-2", "reps-3"],
+        "moments": {
+          "pick": { "line": "reps-1", "word": "weight" },
+          "eight": { "line": "reps-1", "word": "eight" },
+          "one": { "line": "reps-2", "word": "complete" },
+          "band": { "line": "reps-3", "word": "range" },
+          "stop": { "line": "reps-3", "word": "remain" }
+        }
+      }
+    },
+    {
+      "id": "set",
+      "kind": "scene",
+      "label": "Write what happened",
+      "captions": [
+        { "line": "set-1", "text": "That group of reps is one *set*." },
+        { "line": "set-2", "text": "Record what you actually did, not what your ego hoped happened. Your logbook isn't Instagram." }
+      ],
+      "voice": {
+        "lines": ["set-1", "set-2"],
+        "moments": {
+          "slap": { "line": "set-1", "word": "set" },
+          "honest": { "line": "set-2", "word": "actually" },
+          "ego": { "line": "set-2", "word": "ego" },
+          "selfie": { "line": "set-2", "word": "logbook" }
+        }
+      },
+      "gags": {
+        "insta": { "line": "set-2", "word": "Instagram" }
+      }
+    },
+    {
+      "id": "rir",
+      "kind": "scene",
+      "label": "The tank",
+      "captions": [
+        { "line": "rir-1", "text": "Now RIR, *reps in reserve*: the clean reps you think were left in the tank." },
+        { "line": "rir-2", "text": "Two reps in reserve means you stopped, believing you could do about two more." },
+        { "line": "rir-3", "text": "It's an *estimate*, not a laboratory reading. Nobody is wiring your biceps to a hospital monitor." },
+        { "line": "rir-4", "text": "Beginners often get better at judging it through practice." }
+      ],
+      "voice": {
+        "lines": ["rir-1", "rir-2", "rir-3", "rir-4"],
+        "moments": {
+          "rir": { "line": "rir-1", "word": "reserve" },
+          "tank": { "line": "rir-1", "word": "tank" },
+          "two": { "line": "rir-2", "word": "Two" },
+          "more": { "line": "rir-2", "word": "two", "n": 2 },
+          "estimate": { "line": "rir-3", "word": "estimate" },
+          "lab": { "line": "rir-3", "word": "laboratory" },
+          "wire": { "line": "rir-3", "word": "wiring" },
+          "beginners": { "line": "rir-4", "word": "Beginners" },
+          "practice": { "line": "rir-4", "word": "practice" }
+        }
+      },
+      "gags": {
+        "monitor": { "line": "rir-3", "word": "monitor" }
+      }
+    },
+    {
+      "id": "tap-rir",
+      "kind": "tap",
+      "label": "Your turn",
+      "prompt": "Which set ended at *2 RIR*?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 reps — felt comfortable, several clean reps left",
+          "correct": false,
+          "feedback": "Comfortable, with several clean reps left? That's more like four in reserve. Comfortable is for your sofa.",
+          "line": "tap-a"
+        },
+        {
+          "id": "b",
+          "text": "10 reps — about two more clean reps possible",
+          "correct": true,
+          "feedback": "That's it. About two clean reps left in the tank.",
+          "line": "tap-b"
+        },
+        {
+          "id": "c",
+          "text": "9 reps — not one more clean rep possible",
+          "correct": false,
+          "feedback": "Nothing clean left? That's zero reps in reserve, your limit. Today's plan said stop with two left.",
+          "line": "tap-c"
+        }
+      ],
+      "skipFeedback": "Answer: B. That's it. About two clean reps left in the tank.",
+      "skipPrefix": "Answer: B.",
+      "advanceAfter": 2.6,
+      "voice": { "prompt": "tap-prompt" },
+      "gags": {
+        "sofa": { "line": "tap-a", "word": "sofa" }
+      }
+    },
+    {
+      "id": "rest",
+      "kind": "scene",
+      "label": "The timer",
+      "captions": [
+        { "line": "rest-1", "text": "Then rest for two minutes. Start the timer *after* the set ends." },
+        { "line": "rest-2", "text": "Rest is not cheating. It keeps the next set looking like training, not a dramatic furniture move." }
+      ],
+      "voice": {
+        "lines": ["rest-1", "rest-2"],
+        "moments": {
+          "rest": { "line": "rest-1", "word": "rest" },
+          "timer": { "line": "rest-1", "word": "after" },
+          "cheat": { "line": "rest-2", "word": "cheating" },
+          "next": { "line": "rest-2", "word": "next" },
+          "dramatic": { "line": "rest-2", "word": "dramatic" }
+        }
+      },
+      "gags": {
+        "furniture": { "line": "rest-2", "word": "furniture" }
+      }
+    },
+    {
+      "id": "adjust",
+      "kind": "scene",
+      "label": "Too easy, too hard",
+      "captions": [
+        { "line": "adjust-1", "text": "Ten reps, with about four in reserve? *Too easy.* Next set, consider a small weight increase." },
+        { "line": "adjust-2", "text": "Missed eight, or lost clean technique? *Too hard.* Reduce the weight a little." },
+        { "line": "adjust-3", "text": "Useful *information*, not failure. Definitely not a breakup." }
+      ],
+      "voice": {
+        "lines": ["adjust-1", "adjust-2", "adjust-3"],
+        "moments": {
+          "easy": { "line": "adjust-1", "word": "easy" },
+          "plateOn": { "line": "adjust-1", "word": "increase" },
+          "missed": { "line": "adjust-2", "word": "Missed" },
+          "hard": { "line": "adjust-2", "word": "hard" },
+          "plateOff": { "line": "adjust-2", "word": "Reduce" },
+          "info": { "line": "adjust-3", "word": "information" }
+        }
+      },
+      "gags": {
+        "breakup": { "line": "adjust-3", "word": "breakup" }
+      }
+    },
+    {
+      "id": "drag-plan",
+      "kind": "drag",
+      "label": "Your turn",
+      "prompt": "Write *today's plan*.",
+      "target": "the plan",
+      "hint": "Drag a part onto {target} — or tap it, then tap {target}.",
+      "hintSelected": "Now tap {target} to write it.",
+      "hintPickFirst": "Pick a part first, then tap {target}.",
+      "tokens": [
+        {
+          "id": "sets",
+          "label": "3 sets",
+          "accept": true,
+          "feedback": "Three sets, same goal each time. Reps may fall slightly as fatigue builds. That's normal.",
+          "line": "drag-sets"
+        },
+        {
+          "id": "reps",
+          "label": "8–10 reps",
+          "accept": true,
+          "feedback": "Eight to ten reps. Stop inside the range.",
+          "line": "drag-reps"
+        },
+        {
+          "id": "rir",
+          "label": "Stop at 2 RIR",
+          "accept": true,
+          "feedback": "Two reps in reserve. Two clean ones left in the tank.",
+          "line": "drag-rir"
+        },
+        {
+          "id": "rest",
+          "label": "2 min rest",
+          "accept": true,
+          "feedback": "Two minutes of rest. The timer starts after the set ends.",
+          "line": "drag-rest"
+        },
+        {
+          "id": "skip",
+          "label": "Skip the rest",
+          "accept": false,
+          "feedback": "Skip the rest? Bounced. Rest is part of the plan, not a tea break you have to earn.",
+          "line": "drag-skip"
+        }
+      ],
+      "doneFeedback": "Plan written. Now read it aloud.",
+      "skipFeedback": "3 sets of 8–10, stop at 2 RIR, rest 2 minutes. Rest is part of the plan.",
+      "outro": {
+        "line": "drag-done",
+        "text": "Now read it aloud. Three sets of eight to ten reps. Stop with about two clean reps left. Rest two minutes between sets. Decoded, and nobody needed tuition classes.",
+        "duration": 10
+      },
+      "voice": { "prompt": "drag-prompt", "done": "drag-done" },
+      "gags": {
+        "tea": { "line": "drag-skip", "word": "tea" },
+        "tuition": { "line": "drag-done", "word": "tuition" }
+      }
+    },
+    {
+      "id": "quiz",
+      "kind": "quiz",
+      "label": "Check yourself",
+      "voice": { "intro": "quiz-intro", "right": "quiz-right", "wrong": "quiz-wrong" },
+      "captions": [
+        { "line": "quiz-intro", "text": "Two quick questions. Calculators not allowed." }
+      ],
+      "gags": {
+        "calc": { "line": "quiz-intro", "word": "Calculators" },
+        "star": { "line": "quiz-right", "word": "star" }
+      }
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "label": "Takeaways",
+      "voice": { "lines": ["end-1"], "lead": 0.9 },
+      "captions": [
+        { "line": "end-1", "text": "Sets, reps, rest, and reps in reserve. Decoded. Now go log your first set." }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your first set reaches 10 reps and feels like 4 RIR. What should you consider next?",
+      "options": [
+        "Cut the rest short and rush directly into another set",
+        "Use a slightly heavier weight with clean form",
+        "Keep lifting until every rep becomes uneven"
+      ],
+      "answer": 1,
+      "why": "You stopped farther from your limit than the planned 2 RIR. A small load increase may bring the next set closer to the target."
+    },
+    {
+      "q": "What does 2 RIR mean after a set?",
+      "options": [
+        "You completed exactly two reps in total",
+        "You must rest for exactly two minutes",
+        "You likely had two clean reps remaining"
+      ],
+      "answer": 2,
+      "why": "RIR describes estimated reps left in the tank, not reps completed or minutes of rest."
+    }
+  ],
+  "takeaways": [
+    "A rep is one movement, while a set is a group of reps.",
+    "RIR estimates how many clean reps remained when you stopped the set.",
+    "Rest supports the quality of your next set and is part of the plan."
+  ],
+  "sources": [
+    {
+      "short": "Helms et al. 2016 (Strength Cond J)",
+      "label": "Helms EC et al. (2016) Strength Cond J — repetitions-in-reserve scale for resistance training",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27531969/"
+    },
+    {
+      "short": "ACSM 2009 progression models",
+      "label": "American College of Sports Medicine (2009) — progression models in resistance training",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+    }
+  ]
+}

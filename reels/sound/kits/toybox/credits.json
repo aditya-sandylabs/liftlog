@@ -1,0 +1,40 @@
+{
+ "music": {
+  "credit": "Original loop composed for LiftLog and rendered procedurally (music_toybox.py) \u2014 no third-party material",
+  "page": null,
+  "lufs": -16.0
+ },
+ "sources": {
+  "BigSoundBank.com, Joseph Sardin (CC0 1.0)": [
+   "0206_large-spring.ogg",
+   "0222_birds-waking-1.ogg",
+   "0425_nocturnal-insect-2.ogg",
+   "0879_squeaker-toy-2.ogg",
+   "1508_plastic-squeaks.ogg",
+   "1795_whoosh-3.ogg",
+   "1797_whoosh-5.ogg",
+   "1801_whoosh-8.ogg",
+   "2272_cartoon-block-3.ogg",
+   "2281_boing-cartoon-5.ogg",
+   "2282_boing-cartoon-6.ogg",
+   "2283_boing-cartoon-7.ogg",
+   "3332_couinement-jouet-2.ogg",
+   "3449_shoe-squeak-3.ogg"
+  ],
+  "Kenney.nl \u2014 impactsounds pack (CC0 1.0)": [
+   "k_impactsounds_impactPlank_medium_000.ogg",
+   "k_impactsounds_impactPlank_medium_002.ogg",
+   "k_impactsounds_impactSoft_heavy_001.ogg",
+   "k_impactsounds_impactSoft_heavy_002.ogg",
+   "k_impactsounds_impactSoft_heavy_003.ogg",
+   "k_impactsounds_impactSoft_heavy_004.ogg",
+   "k_impactsounds_impactWood_heavy_000.ogg",
+   "k_impactsounds_impactWood_heavy_002.ogg",
+   "k_impactsounds_impactWood_heavy_003.ogg",
+   "k_impactsounds_impactWood_light_000.ogg",
+   "k_impactsounds_impactWood_light_001.ogg",
+   "k_impactsounds_impactWood_light_002.ogg",
+   "k_impactsounds_impactWood_light_003.ogg"
+  ]
+ }
+}

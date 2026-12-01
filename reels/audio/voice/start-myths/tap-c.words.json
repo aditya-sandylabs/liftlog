@@ -1,0 +1,87 @@
+[
+ {
+  "w": "Unfamiliar",
+  "start": 0.1,
+  "end": 0.602
+ },
+ {
+  "w": "training",
+  "start": 0.662,
+  "end": 1.004
+ },
+ {
+  "w": "can",
+  "start": 1.044,
+  "end": 1.164
+ },
+ {
+  "w": "cause",
+  "start": 1.224,
+  "end": 1.445
+ },
+ {
+  "w": "soreness",
+  "start": 1.525,
+  "end": 1.887
+ },
+ {
+  "w": "later.",
+  "start": 1.967,
+  "end": 2.228
+ },
+ {
+  "w": "Still",
+  "start": 2.489,
+  "end": 2.71
+ },
+ {
+  "w": "not",
+  "start": 2.77,
+  "end": 2.91
+ },
+ {
+  "w": "a",
+  "start": 2.95,
+  "end": 2.97
+ },
+ {
+  "w": "scoreboard,",
+  "start": 3.031,
+  "end": 3.593
+ },
+ {
+  "w": "but",
+  "start": 3.974,
+  "end": 4.094
+ },
+ {
+  "w": "it's",
+  "start": 4.155,
+  "end": 4.295
+ },
+ {
+  "w": "not",
+  "start": 4.355,
+  "end": 4.516
+ },
+ {
+  "w": "the",
+  "start": 4.576,
+  "end": 4.656
+ },
+ {
+  "w": "odd",
+  "start": 4.817,
+  "end": 4.978
+ },
+ {
+  "w": "one",
+  "start": 5.218,
+  "end": 5.359
+ },
+ {
+  "w": "out.",
+  "start": 5.379,
+  "end": 5.54
+ }
+]

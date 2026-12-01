@@ -1,0 +1,532 @@
+{
+ "id": "comic",
+ "version": 1,
+ "sprite": {
+  "ogg": "sfx.ogg",
+  "mp3": "sfx.mp3",
+  "marker": 0.1,
+  "duration": 39.739
+ },
+ "sounds": {
+  "build1": [
+   0.202,
+   0.388
+  ],
+  "build2": [
+   0.66,
+   0.25
+  ],
+  "clank1": [
+   0.98,
+   0.1936
+  ],
+  "clank2": [
+   1.2436,
+   0.15
+  ],
+  "clank3": [
+   1.4636,
+   0.1384
+  ],
+  "clank4": [
+   1.672,
+   0.2632
+  ],
+  "correct": [
+   2.0052,
+   0.3532
+  ],
+  "ding": [
+   2.4284,
+   0.6
+  ],
+  "dropok": [
+   3.0984,
+   0.16
+  ],
+  "fanfare": [
+   3.3284,
+   1.9
+  ],
+  "flip": [
+   5.2984,
+   0.6
+  ],
+  "hook": [
+   5.9684,
+   0.7
+  ],
+  "hop1": [
+   6.7384,
+   0.2188
+  ],
+  "hop2": [
+   7.0272,
+   0.2059
+  ],
+  "hum": [
+   7.3031,
+   0.7
+  ],
+  "land1": [
+   8.0731,
+   0.4403
+  ],
+  "land2": [
+   8.5834,
+   0.3155
+  ],
+  "metermax": [
+   8.9688,
+   0.55
+  ],
+  "night": [
+   9.5888,
+   10.0
+  ],
+  "no": [
+   19.7788,
+   0.58
+  ],
+  "pickup": [
+   20.4288,
+   0.1616
+  ],
+  "pop1": [
+   20.6605,
+   0.1
+  ],
+  "pop2": [
+   20.8305,
+   0.1
+  ],
+  "pop3": [
+   21.0005,
+   0.1
+  ],
+  "pow1": [
+   21.1705,
+   0.4824
+  ],
+  "pow2": [
+   21.7228,
+   0.4069
+  ],
+  "pow3": [
+   22.1997,
+   0.3576
+  ],
+  "qcorrect": [
+   22.6273,
+   0.3532
+  ],
+  "qwrong": [
+   23.0505,
+   1.7304
+  ],
+  "reject": [
+   24.8509,
+   0.7247
+  ],
+  "rel1": [
+   25.6456,
+   0.5
+  ],
+  "rel2": [
+   26.2156,
+   0.5
+  ],
+  "reveal": [
+   26.7856,
+   0.8
+  ],
+  "sleep": [
+   27.6556,
+   1.4462
+  ],
+  "son1": [
+   29.1718,
+   0.45
+  ],
+  "son2": [
+   29.6918,
+   0.4
+  ],
+  "sparkle": [
+   30.1618,
+   1.035
+  ],
+  "stamp": [
+   31.2668,
+   0.4156
+  ],
+  "strainLoop": [
+   31.7524,
+   2.5
+  ],
+  "success": [
+   34.4424,
+   0.581
+  ],
+  "swipe1": [
+   35.0934,
+   0.2739
+  ],
+  "swipe2": [
+   35.4374,
+   0.3712
+  ],
+  "swipe3": [
+   35.8785,
+   0.9604
+  ],
+  "tick1": [
+   36.9089,
+   0.0649
+  ],
+  "tick2": [
+   37.0438,
+   0.0702
+  ],
+  "whoosh1": [
+   37.184,
+   0.4185
+  ],
+  "whoosh2": [
+   37.6725,
+   0.3677
+  ],
+  "wobble": [
+   38.1102,
+   0.9888
+  ],
+  "wrong": [
+   39.1691,
+   0.5
+  ]
+ },
+ "cues": {
+  "ui.toggle": {
+   "v": [
+    "pop1"
+   ],
+   "g": 0.4
+  },
+  "ui.tap": {
+   "v": [
+    "tick1",
+    "tick2"
+   ],
+   "g": 0.35,
+   "j": 0.06
+  },
+  "ui.correct": {
+   "v": [
+    "correct"
+   ],
+   "g": 0.6
+  },
+  "ui.wrong": {
+   "v": [
+    "wrong"
+   ],
+   "g": 0.5
+  },
+  "ui.skip": {
+   "v": [
+    "whoosh2"
+   ],
+   "g": 0.4
+  },
+  "beat.enter": null,
+  "transition": null,
+  "caption.pop": {
+   "v": [
+    "tick1",
+    "tick2"
+   ],
+   "g": 0.15,
+   "j": 0.08
+  },
+  "caption.type": null,
+  "obj.pop": {
+   "v": [
+    "pop1",
+    "pop2",
+    "pop3"
+   ],
+   "g": 0.45,
+   "j": 0.06
+  },
+  "obj.hop": {
+   "v": [
+    "hop1",
+    "hop2"
+   ],
+   "g": 0.4,
+   "j": 0.06,
+   "max": 3
+  },
+  "obj.tick": {
+   "v": [
+    "ding"
+   ],
+   "g": 0.35,
+   "j": 0.03
+  },
+  "obj.land": {
+   "v": [
+    "land1",
+    "land2"
+   ],
+   "g": 0.75,
+   "j": 0.04
+  },
+  "obj.whoosh": {
+   "v": [
+    "whoosh1",
+    "whoosh2"
+   ],
+   "g": 0.55,
+   "j": 0.05
+  },
+  "obj.swipe": {
+   "v": [
+    "swipe1",
+    "swipe2",
+    "swipe3"
+   ],
+   "g": 0.4,
+   "j": 0.05,
+   "max": 3
+  },
+  "obj.stamp": {
+   "v": [
+    "stamp"
+   ],
+   "g": 0.8
+  },
+  "obj.impact": {
+   "v": [
+    "pow1",
+    "pow2",
+    "pow3"
+   ],
+   "g": 0.7,
+   "j": 0.04
+  },
+  "obj.hit": {
+   "v": [
+    "clank1",
+    "clank2",
+    "clank3",
+    "clank4"
+   ],
+   "g": 0.25,
+   "j": 0.06,
+   "max": 3
+  },
+  "obj.draw": null,
+  "obj.strain": {
+   "v": [
+    "son1",
+    "son2"
+   ],
+   "g": 0.5,
+   "j": 0.04,
+   "ir": 0.12
+  },
+  "obj.release": {
+   "v": [
+    "rel1",
+    "rel2"
+   ],
+   "g": 0.55,
+   "j": 0.04
+  },
+  "obj.build": {
+   "v": [
+    "build1",
+    "build2"
+   ],
+   "g": 0.55,
+   "ir": 0.25
+  },
+  "obj.flip": {
+   "v": [
+    "flip"
+   ],
+   "g": 0.45
+  },
+  "obj.scribble": null,
+  "obj.erase": null,
+  "obj.sparkle": {
+   "v": [
+    "sparkle"
+   ],
+   "g": 0.28,
+   "j": 0.02
+  },
+  "char.hum": {
+   "v": [
+    "hum"
+   ],
+   "g": 0.4
+  },
+  "char.no": {
+   "v": [
+    "no"
+   ],
+   "g": 0.5
+  },
+  "char.sleep": {
+   "v": [
+    "sleep"
+   ],
+   "g": 0.45
+  },
+  "char.wobble": {
+   "v": [
+    "wobble"
+   ],
+   "g": 0.5
+  },
+  "meter.max": {
+   "v": [
+    "metermax"
+   ],
+   "g": 0.5
+  },
+  "meter.step": null,
+  "drag.pickup": {
+   "v": [
+    "pickup"
+   ],
+   "g": 0.4
+  },
+  "drag.drop.ok": {
+   "v": [
+    "dropok"
+   ],
+   "g": 0.55
+  },
+  "drag.drop.reject": {
+   "v": [
+    "reject"
+   ],
+   "g": 0.6
+  },
+  "success": {
+   "v": [
+    "success"
+   ],
+   "g": 0.6
+  },
+  "fanfare": {
+   "v": [
+    "fanfare"
+   ],
+   "g": 0.65
+  },
+  "sting.hook": {
+   "v": [
+    "hook"
+   ],
+   "g": 0.6
+  },
+  "sting.reveal": {
+   "v": [
+    "reveal"
+   ],
+   "g": 0.5
+  },
+  "quiz.correct": {
+   "v": [
+    "qcorrect"
+   ],
+   "g": 0.6
+  },
+  "quiz.wrong": {
+   "v": [
+    "qwrong"
+   ],
+   "g": 0.55
+  },
+  "ambient.night": null,
+  "ambient.day": null
+ },
+ "loops": {
+  "strain": {
+   "s": "strainLoop",
+   "g": 0.75,
+   "rate": [
+    0.75,
+    1.5
+   ],
+   "curve": 1.25
+  },
+  "ambient.night": {
+   "s": "night",
+   "g": 0.25,
+   "random": 1
+  }
+ },
+ "music": {
+  "ogg": "music.ogg",
+  "mp3": "music.mp3",
+  "loopStart": 0,
+  "loopEnd": 66.2727
+ },
+ "duck": {
+  "fanfare": [
+   0.3,
+   2.0
+  ],
+  "sting.hook": [
+   0.45,
+   1.2
+  ],
+  "sting.reveal": [
+   0.5,
+   1.2
+  ],
+  "success": [
+   0.65,
+   1.0
+  ],
+  "meter.max": [
+   0.55,
+   1.2
+  ],
+  "quiz.correct": [
+   0.6,
+   0.9
+  ],
+  "quiz.wrong": [
+   0.6,
+   0.9
+  ],
+  "ui.correct": [
+   0.65,
+   0.8
+  ],
+  "ui.wrong": [
+   0.65,
+   0.8
+  ],
+  "obj.stamp": [
+   0.7,
+   0.5
+  ],
+  "obj.land": [
+   0.75,
+   0.5
+  ]
+ },
+ "mix": {
+  "sfx": 1.0,
+  "music": 0.26,
+  "ambience": 0.55,
+  "level": 1.65
+ }
+}

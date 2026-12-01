@@ -1,0 +1,47 @@
+[
+ {
+  "w": "Beginners",
+  "start": 0.1,
+  "end": 0.541
+ },
+ {
+  "w": "often",
+  "start": 0.702,
+  "end": 0.902
+ },
+ {
+  "w": "improve",
+  "start": 0.943,
+  "end": 1.284
+ },
+ {
+  "w": "quickly,",
+  "start": 1.344,
+  "end": 1.645
+ },
+ {
+  "w": "because",
+  "start": 1.985,
+  "end": 2.246
+ },
+ {
+  "w": "nearly",
+  "start": 2.286,
+  "end": 2.527
+ },
+ {
+  "w": "everything",
+  "start": 2.647,
+  "end": 3.028
+ },
+ {
+  "w": "is",
+  "start": 3.068,
+  "end": 3.149
+ },
+ {
+  "w": "new.",
+  "start": 3.209,
+  "end": 3.369
+ }
+]

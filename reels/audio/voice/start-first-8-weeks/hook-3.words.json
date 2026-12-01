@@ -1,0 +1,62 @@
+[
+ {
+  "w": "The",
+  "start": 0.1,
+  "end": 0.18
+ },
+ {
+  "w": "mirror",
+  "start": 0.241,
+  "end": 0.481
+ },
+ {
+  "w": "may",
+  "start": 0.541,
+  "end": 0.662
+ },
+ {
+  "w": "change",
+  "start": 0.722,
+  "end": 1.043
+ },
+ {
+  "w": "more",
+  "start": 1.083,
+  "end": 1.243
+ },
+ {
+  "w": "slowly.",
+  "start": 1.263,
+  "end": 1.584
+ },
+ {
+  "w": "That",
+  "start": 1.945,
+  "end": 2.106
+ },
+ {
+  "w": "does",
+  "start": 2.146,
+  "end": 2.286
+ },
+ {
+  "w": "not",
+  "start": 2.306,
+  "end": 2.447
+ },
+ {
+  "w": "erase",
+  "start": 2.527,
+  "end": 2.868
+ },
+ {
+  "w": "real",
+  "start": 2.908,
+  "end": 3.088
+ },
+ {
+  "w": "improvement.",
+  "start": 3.128,
+  "end": 3.59
+ }
+]

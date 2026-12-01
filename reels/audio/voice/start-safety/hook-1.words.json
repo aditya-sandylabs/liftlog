@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Welcome",
+  "start": 0.121,
+  "end": 0.482
+ },
+ {
+  "w": "aboard.",
+  "start": 0.522,
+  "end": 0.864
+ },
+ {
+  "w": "Unlike",
+  "start": 1.185,
+  "end": 1.607
+ },
+ {
+  "w": "on",
+  "start": 1.627,
+  "end": 1.688
+ },
+ {
+  "w": "a",
+  "start": 1.728,
+  "end": 1.748
+ },
+ {
+  "w": "flight,",
+  "start": 1.828,
+  "end": 2.15
+ },
+ {
+  "w": "please",
+  "start": 2.27,
+  "end": 2.531
+ },
+ {
+  "w": "actually",
+  "start": 2.672,
+  "end": 2.993
+ },
+ {
+  "w": "watch",
+  "start": 3.094,
+  "end": 3.315
+ },
+ {
+  "w": "this",
+  "start": 3.415,
+  "end": 3.556
+ },
+ {
+  "w": "safety",
+  "start": 3.596,
+  "end": 3.897
+ },
+ {
+  "w": "briefing.",
+  "start": 3.978,
+  "end": 4.319
+ }
+]

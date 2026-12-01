@@ -79,6 +79,32 @@ export function searchLessons(index, files, query) {
   }
   return results;
 }
+/* Live reels: the reel's quiz is the lesson's quiz copied verbatim, but answers are matched by question and
+   option TEXT (not position) so a reordered or partial reel quiz can never mark a wrong answer right. */
+const sameText = (a, b) => String(a ?? '').replace(/\s+/g,' ').trim().toLocaleLowerCase() === String(b ?? '').replace(/\s+/g,' ').trim().toLocaleLowerCase();
+export function mapReelAnswers(lessonQuiz, reelQuiz, reelAnswers) {
+  return (lessonQuiz || []).map(q => {
+    const i = (reelQuiz || []).findIndex(r => sameText(r?.q,q.q));
+    const pick = i < 0 ? null : reelAnswers?.[i];
+    if (!Number.isInteger(pick)) return null;
+    const j = (q.options || []).findIndex(o => sameText(o,reelQuiz[i].options?.[pick]));
+    return j < 0 ? null : j;
+  });
+}
+/* learn/reels.json → { base: URL, reels: { lessonId: { skin, lesson, voice } } }; anything malformed = no reels */
+export function parseReels(data, base) {
+  const out = {base:null,reels:{}};
+  if (!data || typeof data !== 'object' || typeof data.base !== 'string' || !data.reels || typeof data.reels !== 'object') return out;
+  let root;
+  try { root = new URL(data.base,base); } catch { return out; }
+  if (root.origin !== new URL(base).origin) return out;
+  if (!root.pathname.endsWith('/')) root.pathname += '/';
+  out.base = root;
+  for (const [id,r] of Object.entries(data.reels)) {
+    if (/^[a-z0-9-]+$/.test(id) && r && typeof r.skin === 'string' && /^[a-z0-9-]+$/.test(r.skin)) out.reels[id] = {skin:r.skin,lesson:r.lesson,voice:r.voice};
+  }
+  return out;
+}
 function loadProgress() {
   try {
     const p = JSON.parse(localStorage.getItem(KEY));
@@ -102,9 +128,11 @@ export function mountLearn(rootEl, ctx = {}) {
   let progress = loadProgress(), cleanups = [], observer = null, active = null, popup = null, popupTrigger = null;
   const files = new Map(), backStack = [];
   let suspended = null, lastScroll = 0;
+  /* live reels: reelsPromise = parsed learn/reels.json; reel = the mounted reel; lessonView = what the open lesson shows */
+  let reelsPromise = null, reel = null, lessonView = 'text';
   function rememberScroll() { if (rootEl.getClientRects().length && rootEl.offsetHeight && !suspended) lastScroll = window.scrollY; }
   function captureState(scroll = window.scrollY) {
-    return {route,pathId,scroll,search:rootEl.querySelector('.ln-search')?.value || '',searchHTML:rootEl.querySelector('.ln-search-results')?.innerHTML || '',
+    return {route,pathId,scroll,lessonView,search:rootEl.querySelector('.ln-search')?.value || '',searchHTML:rootEl.querySelector('.ln-search-results')?.innerHTML || '',
       answers:active?.answers.slice(),seen:active?.seen,
       details:[...rootEl.querySelectorAll('details')].map(el => el.open),
       flips:[...rootEl.querySelectorAll('[data-flip]')].filter(el => el.getAttribute('aria-pressed') === 'true').map(el => el.dataset.flip),
@@ -113,6 +141,8 @@ export function mountLearn(rootEl, ctx = {}) {
   function openExercise(slug) { suspended = captureState(); lastScroll = suspended.scroll; ctx.openExercise?.(slug); }
   async function resume() {
     if (destroyed) return;
+    /* Back to Learn with a reel on screen: keep it (it froze while hidden) instead of restarting it */
+    if (!suspended && reel && lessonView === 'reel' && reel.route === route) return;
     const state = suspended || captureState(lastScroll); suspended = null;
     await open(state.route,{restore:state});
   }
@@ -154,6 +184,44 @@ export function mountLearn(rootEl, ctx = {}) {
     return files.get(section.id);
   }
   async function allSections() { return Promise.all(index.sections.map(getSection)); }
+  function getReels() {
+    if (ctx.reels === false) return Promise.resolve(parseReels(null,base));
+    if (!reelsPromise) reelsPromise = fetchData('reels.json').then(data => parseReels(data,base));
+    return reelsPromise;
+  }
+  async function reelFor(id) {
+    const r = await getReels();
+    return r.base && r.reels[id] ? {...r.reels[id],base:r.base} : null;
+  }
+  function unmountReel() {
+    if (!reel) return;
+    const r = reel; reel = null;
+    try { r.handle?.unmount(); } catch { /* the frame is gone either way */ }
+  }
+  async function mountLessonReel(info, lesson, token) {
+    const box = rootEl.querySelector('[data-reel-box]'); if (!box) return;
+    const bar = rootEl.querySelector('.ln-reel-bar');
+    if (bar?.offsetHeight) box.style.setProperty('--ln-reel-bar',bar.offsetHeight + 'px');   /* a path line makes the bar taller; keep the reel above the tab bar */
+    const id = lesson.id, here = route;
+    reel = {route:here,handle:null,quiz:null};
+    let mod = null;
+    try { mod = await import(new URL('embed.js',info.base).href); } catch { mod = null; }
+    if (destroyed || token !== epoch) return;
+    const fallback = message => { if (destroyed || token !== epoch) return; console.warn('[learn] live reel unavailable: ' + message); void open(here,{view:'text',reelFailed:true}); };
+    if (!mod || typeof mod.mountReel !== 'function') return fallback('embed.js did not load');
+    try {
+      reel.handle = mod.mountReel(box,{base:info.base.href,lesson:id,skin:info.skin,title:lesson.title,className:'ln-reel-frame',
+        onReady: d => { if (token !== epoch || !reel) return; reel.quiz = d.quiz; box.classList.add('ln-reel-ready'); },
+        onQuiz: d => {
+          if (token !== epoch || !active || !reel) return;
+          const answers = mapReelAnswers(lesson.quiz || [],reel.quiz,d.answers);
+          if (!answers.some(Number.isInteger)) return;
+          active.answers = answers; active.seen = true; checkCompletion();
+        },
+        onRead: () => { if (token === epoch) void open(here,{view:'text'}); },
+        onError: fallback});
+    } catch (e) { fallback(String(e?.message || e)); }
+  }
   function closePopup(restore = true) {
     if (!popup) return;
     popup.remove(); popup = null;
@@ -161,17 +229,17 @@ export function mountLearn(rootEl, ctx = {}) {
     popupTrigger = null;
   }
   function cleanupPage() {
-    closePopup(false); observer?.disconnect(); observer = null; active = null;
+    closePopup(false); observer?.disconnect(); observer = null; active = null; unmountReel();
     for (const cleanup of cleanups.splice(0)) { try { cleanup(); } catch { /* A diagram must not break navigation. */ } }
   }
   function shell(title, content, ready = true) {
     rootEl.innerHTML = `<div class="ln-root"><header class="ln-header"><button type="button" class="ln-back" data-back aria-label="${route === 'home' ? 'Back to LiftLog' : 'Back'}">‹</button><div><span class="ln-eyebrow">LIFTLOG / LEARN</span><h1>${esc(title)}</h1></div></header><div class="ln-main" data-ready="${ready}">${content}</div></div>`;
   }
   const notReady = () => `<div class="ln-empty"><span aria-hidden="true">🧩</span><h2>This section isn't ready yet</h2><p>Your place is safe. Try another topic for now.</p>${button('home','Explore other topics')}</div>`;
-  function lessonRows(section, file) {
+  function lessonRows(section, file, reels = {}) {
     return section.lessons.map((meta,i) => {
       const lesson = file?.lessons.find(l => l.id === meta.id);
-      return `<button type="button" class="ln-lesson-row" data-route="lesson:${esc(meta.id)}"><span class="ln-number">${i+1}</span><span><strong>${esc(meta.title)}</strong><span class="ln-meta">${lesson ? readMinutes(lesson) + ' min read' : 'Coming soon'}${progress.done[meta.id] ? ' · ✓ Done' + (progress.quiz[meta.id] ? ' · ' + progress.quiz[meta.id].correct + '/' + progress.quiz[meta.id].total : '') : ''}</span></span><span aria-hidden="true">›</span></button>`;
+      return `<button type="button" class="ln-lesson-row" data-route="lesson:${esc(meta.id)}"><span class="ln-number">${i+1}</span><span><strong>${esc(meta.title)}</strong><span class="ln-meta">${lesson && reels[meta.id] ? '▶ Live lesson · ' : ''}${lesson ? readMinutes(lesson) + ' min read' : 'Coming soon'}${progress.done[meta.id] ? ' · ✓ Done' + (progress.quiz[meta.id] ? ' · ' + progress.quiz[meta.id].correct + '/' + progress.quiz[meta.id].total : '') : ''}</span></span><span aria-hidden="true">›</span></button>`;
     }).join('');
   }
   function home() {
@@ -230,7 +298,7 @@ export function mountLearn(rootEl, ctx = {}) {
       banner.hidden = !progress.done[lesson.id];
       const score = progress.quiz[lesson.id] || {correct:0,total:(lesson.quiz || []).length};
       const ordered = lessonSequence(index,pathId), pos = ordered.findIndex(l => l.id === lesson.id), next = ordered[pos+1];
-      banner.innerHTML = `Lesson complete ✓<span>You got ${score.correct} of ${score.total} — the explanations above show why</span>${next ? button('lesson:' + next.id,'Next lesson →') : button('home','Keep exploring →')}`;
+      banner.innerHTML = `Lesson complete ✓<span>You got ${score.correct} of ${score.total} — ${lessonView === 'reel' ? 'the reel\'s quiz explains why' : 'the explanations above show why'}</span>${next ? button('lesson:' + next.id,'Next lesson →') : button('home','Keep exploring →')}`;
     }
     const pathCard = rootEl.querySelector('.ln-path-complete');
     const path = index.paths?.find(p => p.id === pathId);
@@ -319,32 +387,46 @@ export function mountLearn(rootEl, ctx = {}) {
     } else if (route.startsWith('section:')) {
       const section = index.sections.find(s => s.id === route.slice(8));
       if (!section) return open('home');
-      const file = await getSection(section); if (destroyed || token !== epoch) return;
-      shell(section.title,`<div class="ln-intro"><span class="ln-hero-emoji" aria-hidden="true">${esc(section.emoji)}</span><h2>${esc(section.title)}</h2><p>${esc(section.blurb)}</p></div>${file ? `<div class="ln-lesson-list">${lessonRows(section,file)}</div>` : notReady()}`);
+      const [file,reels] = await Promise.all([getSection(section),getReels()]); if (destroyed || token !== epoch) return;
+      shell(section.title,`<div class="ln-intro"><span class="ln-hero-emoji" aria-hidden="true">${esc(section.emoji)}</span><h2>${esc(section.title)}</h2><p>${esc(section.blurb)}</p></div>${file ? `<div class="ln-lesson-list">${lessonRows(section,file,reels.reels)}</div>` : notReady()}`);
     } else if (route.startsWith('lesson:')) {
       const id = route.slice(7), section = sectionFor(id);
       if (!section) return open('home');
-      const file = await getSection(section); if (destroyed || token !== epoch) return;
+      const [file,info] = await Promise.all([getSection(section),reelFor(id)]); if (destroyed || token !== epoch) return;
       const lesson = file?.lessons.find(l => l.id === id);
       if (!lesson) { shell(section.title,notReady()); return; }
       progress.last = id; save();
       const ordered = lessonSequence(index,pathId), pos = ordered.findIndex(l => l.id === id);
       const path = index.paths?.find(p => p.id === pathId);
       active = {lesson,file,answers:options.restore?.answers?.length === (lesson.quiz || []).length ? options.restore.answers.slice() : Array((lesson.quiz || []).length).fill(null),seen:!!options.restore?.seen};
-      shell(section.title,`<article class="ln-lesson"><div class="ln-lesson-intro">${path ? `<span class="ln-eyebrow ln-path-eyebrow">Path: ${esc(path.title)} · ${pos+1} of ${ordered.length}</span>` : ''}<span class="ln-eyebrow">${esc(section.emoji)} ${esc(section.title)} · ${readMinutes(lesson)} min read</span><h2 class="ln-title" tabindex="-1">${esc(lesson.title)}</h2><div class="ln-summary"><span class="ln-eyebrow">IN SHORT</span><p>${inline(lesson.summary)}</p></div></div><div class="ln-blocks">${(lesson.blocks || []).map(renderBlock).join('')}</div><aside class="ln-takeaways"><span class="ln-eyebrow">THE PART TO REMEMBER</span><h2>✦ Key takeaways</h2><ul class="ln-list">${(lesson.takeaways || []).map(t => `<li>${inline(t)}</li>`).join('')}</ul></aside><div class="ln-quiz"></div><div class="ln-complete" role="status" hidden></div>${path ? `<aside class="ln-path ln-path-complete" hidden><strong>Path complete ✓</strong><p>You have finished ${esc(path.title)}.</p>${button('home','Keep exploring →')}</aside>` : ''}<details class="ln-sources"><summary>The science behind this</summary><ul>${(lesson.sources || []).map(s => { const url = safeURL(s.url); return `<li>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>` : esc(s.label)}<span class="ln-meta">Checked ${esc(s.checked)}</span></li>`; }).join('')}</ul></details><nav class="ln-prevnext" aria-label="Lesson navigation">${pos > 0 ? button('lesson:' + ordered[pos-1].id,'← Previous: ' + ordered[pos-1].title) : ''}${pos < ordered.length-1 ? button('lesson:' + ordered[pos+1].id,'Next: ' + ordered[pos+1].title + ' →') : button('home','Back to all topics →')}</nav></article>`);
-      renderQuiz();
+      /* A lesson listed in learn/reels.json opens as its live reel every time; the written lesson is one tap away.
+         Restores (exercise detour, back stack) and the explicit switch keep whichever view was showing. */
+      lessonView = info ? ((options.view || options.restore?.lessonView) === 'text' ? 'text' : 'reel') : 'text';
+      const pathEyebrow = path ? `<span class="ln-eyebrow ln-path-eyebrow">Path: ${esc(path.title)} · ${pos+1} of ${ordered.length}</span>` : '';
+      const tail = `<div class="ln-complete" role="status" hidden></div>${path ? `<aside class="ln-path ln-path-complete" hidden><strong>Path complete ✓</strong><p>You have finished ${esc(path.title)}.</p>${button('home','Keep exploring →')}</aside>` : ''}`;
+      const prevnext = `<nav class="ln-prevnext" aria-label="Lesson navigation">${pos > 0 ? button('lesson:' + ordered[pos-1].id,'← Previous: ' + ordered[pos-1].title) : ''}${pos < ordered.length-1 ? button('lesson:' + ordered[pos+1].id,'Next: ' + ordered[pos+1].title + ' →') : button('home','Back to all topics →')}</nav>`;
+      if (lessonView === 'reel') {
+        shell(section.title,`<article class="ln-lesson ln-lesson-reel" data-lesson-view="reel"><div class="ln-reel-bar"><div class="ln-reel-head">${pathEyebrow}<h2 class="ln-title ln-reel-title" tabindex="-1"><span aria-hidden="true">▶ </span>${esc(lesson.title)}</h2></div><button type="button" class="ln-reel-switch" data-switch-view="text">Read instead</button></div><div class="ln-reel" data-reel-box><p class="ln-reel-loading" role="status">Loading the live lesson…</p></div>${tail}${prevnext}</article>`);
+      } else {
+        const watch = info ? `<div class="ln-reel-back">${options.reelFailed ? '<p class="ln-reel-failed" role="status">The live lesson couldn\'t load, so here is the written version.</p>' : ''}<button type="button" class="ln-reel-switch" data-switch-view="reel">▶ Watch the reel</button></div>` : '';
+        shell(section.title,`<article class="ln-lesson"><div class="ln-lesson-intro">${watch}${pathEyebrow}<span class="ln-eyebrow">${esc(section.emoji)} ${esc(section.title)} · ${readMinutes(lesson)} min read</span><h2 class="ln-title" tabindex="-1">${esc(lesson.title)}</h2><div class="ln-summary"><span class="ln-eyebrow">IN SHORT</span><p>${inline(lesson.summary)}</p></div></div><div class="ln-blocks">${(lesson.blocks || []).map(renderBlock).join('')}</div><aside class="ln-takeaways"><span class="ln-eyebrow">THE PART TO REMEMBER</span><h2>✦ Key takeaways</h2><ul class="ln-list">${(lesson.takeaways || []).map(t => `<li>${inline(t)}</li>`).join('')}</ul></aside><div class="ln-quiz"></div>${tail}<details class="ln-sources"><summary>The science behind this</summary><ul>${(lesson.sources || []).map(s => { const url = safeURL(s.url); return `<li>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>` : esc(s.label)}<span class="ln-meta">Checked ${esc(s.checked)}</span></li>`; }).join('')}</ul></details>${prevnext}</article>`);
+        renderQuiz();
+      }
       if (progress.done[id]) {
         const score = progress.quiz[id];
         const banner = rootEl.querySelector('.ln-complete'); banner.hidden = false;
-        banner.innerHTML = `Lesson complete ✓<span>${score ? `You got ${score.correct} of ${score.total} — the explanations above show why` : 'You have completed this lesson.'}</span>${ordered[pos+1] ? button('lesson:' + ordered[pos+1].id,'Next lesson →') : button('home','Keep exploring →')}`;
+        banner.innerHTML = `Lesson complete ✓<span>${score ? `You got ${score.correct} of ${score.total} — ${lessonView === 'reel' ? 'the reel\'s quiz explains why' : 'the explanations above show why'}` : 'You have completed this lesson.'}</span>${ordered[pos+1] ? button('lesson:' + ordered[pos+1].id,'Next lesson →') : button('home','Keep exploring →')}`;
         const pathCard = rootEl.querySelector('.ln-path-complete'); if (pathCard) pathCard.hidden = !path.lessons.every(id => progress.done[id]);
       }
-      observer = new IntersectionObserver(entries => {
-        if (token === epoch && active && entries.some(e => e.isIntersecting)) { active.seen = true; checkCompletion(); observer?.disconnect(); }
-      },{rootMargin:'-70px 0px 0px 0px',threshold:0.01});
-      observer.observe(rootEl.querySelector('.ln-takeaways'));
-      await Promise.all([initWidgets(lesson,token),initExanim(lesson,token)]);
-      if (destroyed || token !== epoch) return;
+      if (lessonView === 'reel') void mountLessonReel(info,lesson,token);
+      else {
+        observer = new IntersectionObserver(entries => {
+          if (token === epoch && active && entries.some(e => e.isIntersecting)) { active.seen = true; checkCompletion(); observer?.disconnect(); }
+        },{rootMargin:'-70px 0px 0px 0px',threshold:0.01});
+        observer.observe(rootEl.querySelector('.ln-takeaways'));
+        await Promise.all([initWidgets(lesson,token),initExanim(lesson,token)]);
+        if (destroyed || token !== epoch) return;
+      }
     } else return open('home');
     if (!ctx.reducedMotion) { /* Navigation is deliberately instantaneous even without reduced motion. */ }
     window.scrollTo({top:0,behavior:'instant'});
@@ -384,6 +466,7 @@ export function mountLearn(rootEl, ctx = {}) {
       const back = index ? backRoute(route,index) : null; if (back) return void open(back); suspended = captureState(); return ctx.exit?.();
     }
     if (el.hasAttribute('data-retry')) { indexPromise = null; files.clear(); return void open(route); }
+    if (el.dataset.switchView) { backStack.length = 0; return void open(route,{view:el.dataset.switchView}); }
     if (el.dataset.route) {
       if (el.matches('.ln-inline, .ln-search-hit')) backStack.push(captureState());
       else backStack.length = 0;

@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Tired,",
+  "start": 0.06,
+  "end": 0.462
+ },
+ {
+  "w": "shaky",
+  "start": 0.602,
+  "end": 0.863
+ },
+ {
+  "w": "or",
+  "start": 0.944,
+  "end": 1.024
+ },
+ {
+  "w": "warm",
+  "start": 1.084,
+  "end": 1.265
+ },
+ {
+  "w": "muscles,",
+  "start": 1.305,
+  "end": 1.707
+ },
+ {
+  "w": "and",
+  "start": 2.028,
+  "end": 2.148
+ },
+ {
+  "w": "breathing",
+  "start": 2.208,
+  "end": 2.61
+ },
+ {
+  "w": "that",
+  "start": 2.63,
+  "end": 2.771
+ },
+ {
+  "w": "settles",
+  "start": 2.831,
+  "end": 3.172
+ },
+ {
+  "w": "when",
+  "start": 3.192,
+  "end": 3.313
+ },
+ {
+  "w": "you",
+  "start": 3.333,
+  "end": 3.433
+ },
+ {
+  "w": "stop?",
+  "start": 3.473,
+  "end": 3.714
+ },
+ {
+  "w": "Common",
+  "start": 4.116,
+  "end": 4.397
+ },
+ {
+  "w": "training",
+  "start": 4.437,
+  "end": 4.738
+ },
+ {
+  "w": "effort.",
+  "start": 4.818,
+  "end": 5.1
+ }
+]

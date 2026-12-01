@@ -1,0 +1,57 @@
+[
+ {
+  "w": "Across",
+  "start": 0.1,
+  "end": 0.462
+ },
+ {
+  "w": "many",
+  "start": 0.543,
+  "end": 0.723
+ },
+ {
+  "w": "sessions.",
+  "start": 0.804,
+  "end": 1.206
+ },
+ {
+  "w": "Not",
+  "start": 1.507,
+  "end": 1.708
+ },
+ {
+  "w": "overnight.",
+  "start": 1.829,
+  "end": 2.23
+ },
+ {
+  "w": "Not",
+  "start": 2.512,
+  "end": 2.693
+ },
+ {
+  "w": "even",
+  "start": 2.733,
+  "end": 2.894
+ },
+ {
+  "w": "after",
+  "start": 3.034,
+  "end": 3.275
+ },
+ {
+  "w": "one",
+  "start": 3.336,
+  "end": 3.456
+ },
+ {
+  "w": "heroic",
+  "start": 3.476,
+  "end": 3.778
+ },
+ {
+  "w": "Monday.",
+  "start": 3.858,
+  "end": 4.119
+ }
+]

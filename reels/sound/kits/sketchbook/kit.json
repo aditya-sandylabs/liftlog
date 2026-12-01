@@ -1,0 +1,606 @@
+{
+ "id": "sketchbook",
+ "version": 1,
+ "sprite": {
+  "ogg": "sfx.ogg",
+  "mp3": "sfx.mp3",
+  "marker": 0.1,
+  "duration": 48.823
+ },
+ "sounds": {
+  "build1": [
+   0.202,
+   0.8684
+  ],
+  "build2": [
+   1.1404,
+   0.6008
+  ],
+  "check1": [
+   1.8112,
+   0.16
+  ],
+  "check2": [
+   2.0412,
+   0.1471
+  ],
+  "check3": [
+   2.2583,
+   0.16
+  ],
+  "correct": [
+   2.4883,
+   0.5555
+  ],
+  "dropok": [
+   3.1137,
+   1.9
+  ],
+  "erase1": [
+   5.0837,
+   0.9
+  ],
+  "erase2": [
+   6.0537,
+   0.75
+  ],
+  "fanfare": [
+   6.8737,
+   0.9351
+  ],
+  "hit1": [
+   7.8789,
+   0.0789
+  ],
+  "hit2": [
+   8.0278,
+   0.1094
+  ],
+  "hit3": [
+   8.2072,
+   0.1094
+  ],
+  "hook": [
+   8.3866,
+   0.6376
+  ],
+  "hopthump1": [
+   9.0942,
+   0.1456
+  ],
+  "hopthump2": [
+   9.3098,
+   0.1088
+  ],
+  "hum": [
+   9.4887,
+   0.6565
+  ],
+  "marker1": [
+   10.2152,
+   0.3082
+  ],
+  "marker2": [
+   10.5934,
+   0.25
+  ],
+  "marker3": [
+   10.9134,
+   0.2777
+  ],
+  "marker4": [
+   11.2611,
+   0.449
+  ],
+  "metermax": [
+   11.7801,
+   0.9903
+  ],
+  "night": [
+   12.8404,
+   10.0
+  ],
+  "no": [
+   23.0304,
+   0.6159
+  ],
+  "page1": [
+   23.7163,
+   0.7
+  ],
+  "page2": [
+   24.4863,
+   0.5919
+  ],
+  "page3": [
+   25.1482,
+   0.7
+  ],
+  "page4": [
+   25.9182,
+   0.7
+  ],
+  "pickup": [
+   26.6882,
+   0.35
+  ],
+  "place1": [
+   27.1082,
+   0.1892
+  ],
+  "place2": [
+   27.3674,
+   0.2835
+  ],
+  "qcorrect": [
+   27.721,
+   0.7799
+  ],
+  "qwrong": [
+   28.5708,
+   0.5593
+  ],
+  "reject": [
+   29.2001,
+   0.7659
+  ],
+  "rel1": [
+   30.036,
+   0.2313
+  ],
+  "reveal": [
+   30.3373,
+   1.85
+  ],
+  "rope1": [
+   32.2573,
+   0.6246
+  ],
+  "rope2": [
+   32.9518,
+   0.5927
+  ],
+  "scrib1": [
+   33.6145,
+   0.4464
+  ],
+  "scrib2": [
+   34.1309,
+   0.298
+  ],
+  "scrib3": [
+   34.499,
+   0.4464
+  ],
+  "sleep": [
+   35.0154,
+   2.3
+  ],
+  "slide1": [
+   37.3854,
+   0.1326
+  ],
+  "slide2": [
+   37.588,
+   0.5549
+  ],
+  "slide3": [
+   38.2129,
+   0.5825
+  ],
+  "sparkle": [
+   38.8654,
+   1.8788
+  ],
+  "stamp": [
+   40.8143,
+   0.8568
+  ],
+  "strainLoop": [
+   41.741,
+   2.8
+  ],
+  "success": [
+   44.731,
+   0.7799
+  ],
+  "swipe1": [
+   45.5809,
+   0.26
+  ],
+  "swipe2": [
+   45.9109,
+   0.29
+  ],
+  "swipe3": [
+   46.2709,
+   0.3198
+  ],
+  "tap1": [
+   46.6607,
+   0.0441
+  ],
+  "tap2": [
+   46.7748,
+   0.0499
+  ],
+  "tap3": [
+   46.8947,
+   0.0441
+  ],
+  "thump1": [
+   47.0088,
+   0.1834
+  ],
+  "thump2": [
+   47.2622,
+   0.1849
+  ],
+  "wobble": [
+   47.517,
+   0.5999
+  ],
+  "wrong": [
+   48.1869,
+   0.5665
+  ]
+ },
+ "cues": {
+  "ui.toggle": {
+   "v": [
+    "tap1"
+   ],
+   "g": 0.4
+  },
+  "ui.tap": {
+   "v": [
+    "tap1",
+    "tap2",
+    "tap3"
+   ],
+   "g": 0.4,
+   "j": 0.06
+  },
+  "ui.correct": {
+   "v": [
+    "correct"
+   ],
+   "g": 0.6
+  },
+  "ui.wrong": {
+   "v": [
+    "wrong"
+   ],
+   "g": 0.55
+  },
+  "ui.skip": {
+   "v": [
+    "page2"
+   ],
+   "g": 0.4
+  },
+  "beat.enter": null,
+  "transition": {
+   "v": [
+    "page1",
+    "page2",
+    "page3",
+    "page4"
+   ],
+   "g": 0.4,
+   "j": 0.05
+  },
+  "caption.pop": {
+   "v": [
+    "swipe1",
+    "swipe2",
+    "swipe3"
+   ],
+   "g": 0.22,
+   "j": 0.05
+  },
+  "caption.type": null,
+  "obj.pop": {
+   "v": [
+    "place1",
+    "place2"
+   ],
+   "g": 0.45,
+   "j": 0.06
+  },
+  "obj.hop": {
+   "v": [
+    "hopthump1",
+    "hopthump2"
+   ],
+   "g": 0.4,
+   "j": 0.06,
+   "max": 3
+  },
+  "obj.tick": {
+   "v": [
+    "check1",
+    "check2",
+    "check3"
+   ],
+   "g": 0.5,
+   "j": 0.04
+  },
+  "obj.land": {
+   "v": [
+    "thump1",
+    "thump2"
+   ],
+   "g": 0.75,
+   "j": 0.04
+  },
+  "obj.whoosh": {
+   "v": [
+    "slide1",
+    "slide2",
+    "slide3"
+   ],
+   "g": 0.6,
+   "j": 0.05
+  },
+  "obj.swipe": {
+   "v": [
+    "slide1",
+    "slide2"
+   ],
+   "g": 0.5,
+   "j": 0.05
+  },
+  "obj.stamp": {
+   "v": [
+    "stamp"
+   ],
+   "g": 0.85
+  },
+  "obj.impact": {
+   "v": [
+    "stamp"
+   ],
+   "g": 0.8
+  },
+  "obj.hit": {
+   "v": [
+    "hit1",
+    "hit2",
+    "hit3"
+   ],
+   "g": 0.3,
+   "j": 0.07,
+   "max": 3
+  },
+  "obj.draw": {
+   "v": [
+    "marker1",
+    "marker2",
+    "marker3",
+    "marker4"
+   ],
+   "g": 0.32,
+   "j": 0.06,
+   "max": 3
+  },
+  "obj.strain": {
+   "v": [
+    "rope1",
+    "rope2"
+   ],
+   "g": 0.55,
+   "j": 0.05,
+   "ir": 0.1
+  },
+  "obj.release": {
+   "v": [
+    "rel1"
+   ],
+   "g": 0.55,
+   "j": 0.06
+  },
+  "obj.build": {
+   "v": [
+    "build1",
+    "build2"
+   ],
+   "g": 0.55,
+   "ir": 0.2
+  },
+  "obj.flip": {
+   "v": [
+    "page1",
+    "page2",
+    "page3",
+    "page4"
+   ],
+   "g": 0.5,
+   "j": 0.05
+  },
+  "obj.scribble": {
+   "v": [
+    "scrib1",
+    "scrib2",
+    "scrib3"
+   ],
+   "g": 0.45,
+   "j": 0.05
+  },
+  "obj.erase": {
+   "v": [
+    "erase1",
+    "erase2"
+   ],
+   "g": 0.4
+  },
+  "obj.sparkle": {
+   "v": [
+    "sparkle"
+   ],
+   "g": 0.3,
+   "j": 0.02
+  },
+  "char.hum": {
+   "v": [
+    "hum"
+   ],
+   "g": 0.4
+  },
+  "char.no": {
+   "v": [
+    "no"
+   ],
+   "g": 0.5
+  },
+  "char.sleep": {
+   "v": [
+    "sleep"
+   ],
+   "g": 0.45
+  },
+  "char.wobble": {
+   "v": [
+    "wobble"
+   ],
+   "g": 0.5
+  },
+  "meter.max": {
+   "v": [
+    "metermax"
+   ],
+   "g": 0.5
+  },
+  "meter.step": null,
+  "drag.pickup": {
+   "v": [
+    "pickup"
+   ],
+   "g": 0.45
+  },
+  "drag.drop.ok": {
+   "v": [
+    "dropok"
+   ],
+   "g": 0.6
+  },
+  "drag.drop.reject": {
+   "v": [
+    "reject"
+   ],
+   "g": 0.6
+  },
+  "success": {
+   "v": [
+    "success"
+   ],
+   "g": 0.6
+  },
+  "fanfare": {
+   "v": [
+    "fanfare"
+   ],
+   "g": 0.7
+  },
+  "sting.hook": {
+   "v": [
+    "hook"
+   ],
+   "g": 0.65
+  },
+  "sting.reveal": {
+   "v": [
+    "reveal"
+   ],
+   "g": 0.55
+  },
+  "quiz.correct": {
+   "v": [
+    "qcorrect"
+   ],
+   "g": 0.6
+  },
+  "quiz.wrong": {
+   "v": [
+    "qwrong"
+   ],
+   "g": 0.55
+  },
+  "ambient.night": null,
+  "ambient.day": null
+ },
+ "loops": {
+  "strain": {
+   "s": "strainLoop",
+   "g": 0.75,
+   "rate": [
+    0.85,
+    1.35
+   ],
+   "curve": 1.25
+  },
+  "ambient.night": {
+   "s": "night",
+   "g": 0.25,
+   "random": 1
+  }
+ },
+ "music": {
+  "ogg": "music.ogg",
+  "mp3": "music.mp3",
+  "loopStart": 0,
+  "loopEnd": 97.2161
+ },
+ "duck": {
+  "fanfare": [
+   0.3,
+   2.0
+  ],
+  "sting.hook": [
+   0.45,
+   1.2
+  ],
+  "sting.reveal": [
+   0.5,
+   1.2
+  ],
+  "success": [
+   0.65,
+   1.0
+  ],
+  "meter.max": [
+   0.55,
+   1.2
+  ],
+  "quiz.correct": [
+   0.6,
+   0.9
+  ],
+  "quiz.wrong": [
+   0.6,
+   0.9
+  ],
+  "ui.correct": [
+   0.65,
+   0.8
+  ],
+  "ui.wrong": [
+   0.65,
+   0.8
+  ],
+  "obj.stamp": [
+   0.7,
+   0.5
+  ],
+  "obj.land": [
+   0.75,
+   0.5
+  ]
+ },
+ "mix": {
+  "sfx": 1.0,
+  "music": 0.3,
+  "ambience": 0.55,
+  "level": 1.65
+ }
+}

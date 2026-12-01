@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Upgrading",
+  "start": 0.12,
+  "end": 0.601
+ },
+ {
+  "w": "the",
+  "start": 0.621,
+  "end": 0.681
+ },
+ {
+  "w": "driver",
+  "start": 0.721,
+  "end": 1.102
+ },
+ {
+  "w": "before",
+  "start": 1.282,
+  "end": 1.563
+ },
+ {
+  "w": "rebuilding",
+  "start": 1.623,
+  "end": 2.004
+ },
+ {
+  "w": "the",
+  "start": 2.024,
+  "end": 2.084
+ },
+ {
+  "w": "engine.",
+  "start": 2.184,
+  "end": 2.484
+ },
+ {
+  "w": "Same",
+  "start": 2.885,
+  "end": 3.086
+ },
+ {
+  "w": "car,",
+  "start": 3.106,
+  "end": 3.346
+ },
+ {
+  "w": "you've",
+  "start": 3.526,
+  "end": 3.667
+ },
+ {
+  "w": "just",
+  "start": 3.687,
+  "end": 3.867
+ },
+ {
+  "w": "stopped",
+  "start": 3.907,
+  "end": 4.228
+ },
+ {
+  "w": "stalling",
+  "start": 4.288,
+  "end": 4.709
+ },
+ {
+  "w": "at",
+  "start": 4.849,
+  "end": 4.949
+ },
+ {
+  "w": "signals.",
+  "start": 5.009,
+  "end": 5.39
+ }
+]

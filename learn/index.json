@@ -3,8 +3,8 @@
   "title": "Learn",
   "tagline": "The science of lifting, recovery and food — explained for beginners.",
   "paths": [
-    {"id": "first-workout", "emoji": "🏁", "title": "Before your first workout", "blurb": "Five short lessons — about 20 minutes — that get you safely through your first session. The rest is there when you're curious.",
-     "lessons": ["start-safety", "start-reading-a-workout", "tech-what-to-think", "tech-choosing-weight", "tech-warm-up"]}
+    {"id": "first-workout", "emoji": "🏁", "title": "Before your first workout", "blurb": "Six short lessons — under half an hour — that get you safely through your first session. The rest is there when you're curious.",
+     "lessons": ["start-safety", "start-reading-a-workout", "tech-what-to-think", "tech-choosing-weight", "tech-warm-up", "start-how-muscle-grows"]}
   ],
   "sections": [
     {

@@ -1,0 +1,516 @@
+{
+  "schema": "liftlog-reel-lesson/1",
+  "id": "start-myths",
+  "source": "learn/start.json#start-myths",
+  "title": "Gym myths *beginners believe*",
+  "startTag": "Live lesson · about 2 min",
+  "lede": "Watch the myths get busted. Tap and drag when the hero needs you.",
+  "readHref": "#read",
+  "voice": {
+    "manifest": "audio/voice/start-myths/manifest.json",
+    "name": "Thoma (Indic Parler-TTS)",
+    "gap": 0.3,
+    "tail": 0.6
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "scene",
+      "label": "The gang",
+      "captions": [
+        {
+          "line": "hook-1",
+          "text": "Gym myths spread faster than good-morning forwards on the family WhatsApp group."
+        },
+        {
+          "line": "hook-2",
+          "text": "Most myths contain *one small truth*, stretched far too wide."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "hook-1",
+          "hook-2"
+        ],
+        "moments": {
+          "forward": {
+            "line": "hook-1",
+            "word": "forwards"
+          },
+          "most": {
+            "line": "hook-2",
+            "word": "Most"
+          },
+          "truth": {
+            "line": "hook-2",
+            "word": "truth"
+          },
+          "stretch": {
+            "line": "hook-2",
+            "word": "stretched"
+          },
+          "catch": {
+            "line": "hook-2",
+            "word": "wide"
+          }
+        }
+      },
+      "gags": {
+        "whatsapp": {
+          "line": "hook-1",
+          "word": "WhatsApp"
+        }
+      }
+    },
+    {
+      "id": "crunch",
+      "kind": "scene",
+      "label": "Crunch Lord",
+      "captions": [
+        {
+          "line": "crunch-1",
+          "text": "Hundreds of crunches for belly fat? Crunches can train *abdominal endurance*."
+        },
+        {
+          "line": "crunch-2",
+          "text": "But they don't let you *choose* where fat leaves."
+        },
+        {
+          "line": "crunch-3",
+          "text": "Fat loss isn't a delivery app. You don't get to pick the address."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "crunch-1",
+          "crunch-2",
+          "crunch-3"
+        ],
+        "moments": {
+          "crunches": {
+            "line": "crunch-1",
+            "word": "crunches"
+          },
+          "endurance": {
+            "line": "crunch-1",
+            "word": "endurance"
+          },
+          "choose": {
+            "line": "crunch-2",
+            "word": "choose"
+          },
+          "leaves": {
+            "line": "crunch-2",
+            "word": "leaves"
+          },
+          "app": {
+            "line": "crunch-3",
+            "word": "app"
+          }
+        }
+      },
+      "gags": {
+        "address": {
+          "line": "crunch-3",
+          "word": "address"
+        }
+      }
+    },
+    {
+      "id": "sweat",
+      "kind": "scene",
+      "label": "The Sweat Baron",
+      "captions": [
+        {
+          "line": "sweat-1",
+          "text": "More sweat, more fat loss? Then a Delhi summer would be a fitness plan."
+        },
+        {
+          "line": "sweat-2",
+          "text": "Sweat mainly cools you. A lower scale reading after a sweaty session mostly reflects *lost fluid*."
+        },
+        {
+          "line": "sweat-3",
+          "text": "It returns when you drink. Fat change depends on longer-term *energy balance*."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "sweat-1",
+          "sweat-2",
+          "sweat-3"
+        ],
+        "moments": {
+          "sweat": {
+            "line": "sweat-1",
+            "word": "sweat"
+          },
+          "cools": {
+            "line": "sweat-2",
+            "word": "cools"
+          },
+          "scale": {
+            "line": "sweat-2",
+            "word": "scale"
+          },
+          "fluid": {
+            "line": "sweat-2",
+            "word": "fluid"
+          },
+          "drink": {
+            "line": "sweat-3",
+            "word": "drink"
+          },
+          "balance": {
+            "line": "sweat-3",
+            "word": "balance"
+          }
+        }
+      },
+      "gags": {
+        "summer": {
+          "line": "sweat-1",
+          "word": "summer"
+        }
+      }
+    },
+    {
+      "id": "rogues",
+      "kind": "scene",
+      "label": "Rapid fire",
+      "captions": [
+        {
+          "line": "rogues-1",
+          "text": "Light weights tone? Toned usually means some muscle, with less fat covering it."
+        },
+        {
+          "line": "rogues-2",
+          "text": "Muscle turns into fat? They're *different tissues*. One did not transform into the other."
+        },
+        {
+          "line": "rogues-3",
+          "text": "Lifting makes women bulky? That look needs *sustained training*, not accidental contact with a dumbbell."
+        },
+        {
+          "line": "rogues-4",
+          "text": "Lifting stunts teenagers? Properly designed, supervised resistance training is supported for young people."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "rogues-1",
+          "rogues-2",
+          "rogues-3",
+          "rogues-4"
+        ],
+        "moments": {
+          "tone": {
+            "line": "rogues-1",
+            "word": "Toned"
+          },
+          "p2": {
+            "line": "rogues-2",
+            "word": "Muscle"
+          },
+          "tissues": {
+            "line": "rogues-2",
+            "word": "tissues"
+          },
+          "p3": {
+            "line": "rogues-3",
+            "word": "Lifting"
+          },
+          "bulky": {
+            "line": "rogues-3",
+            "word": "bulky"
+          },
+          "sustained": {
+            "line": "rogues-3",
+            "word": "sustained"
+          },
+          "p4": {
+            "line": "rogues-4",
+            "word": "Lifting"
+          },
+          "supervised": {
+            "line": "rogues-4",
+            "word": "supervised"
+          },
+          "young": {
+            "line": "rogues-4",
+            "word": "young"
+          }
+        }
+      },
+      "gags": {
+        "contact": {
+          "line": "rogues-3",
+          "word": "contact"
+        }
+      }
+    },
+    {
+      "id": "pain",
+      "kind": "scene",
+      "label": "Sergeant No-Pain",
+      "captions": [
+        {
+          "line": "pain-1",
+          "text": "The loudest myth: no pain, no gain. Usually printed on a vest two sizes too small."
+        },
+        {
+          "line": "pain-2",
+          "text": "Hard effort can burn, and unfamiliar training can cause soreness later."
+        },
+        {
+          "line": "pain-3",
+          "text": "But sharp or worsening pain is *not a growth target*. Muscle damage is not required to build muscle."
+        }
+      ],
+      "voice": {
+        "lines": [
+          "pain-1",
+          "pain-2",
+          "pain-3"
+        ],
+        "moments": {
+          "shout": {
+            "line": "pain-1",
+            "word": "gain"
+          },
+          "burn": {
+            "line": "pain-2",
+            "word": "burn"
+          },
+          "soreness": {
+            "line": "pain-2",
+            "word": "soreness"
+          },
+          "sharp": {
+            "line": "pain-3",
+            "word": "sharp"
+          },
+          "target": {
+            "line": "pain-3",
+            "word": "target"
+          },
+          "damage": {
+            "line": "pain-3",
+            "word": "damage"
+          }
+        }
+      },
+      "gags": {
+        "vest": {
+          "line": "pain-1",
+          "word": "vest"
+        }
+      }
+    },
+    {
+      "id": "tap-pain",
+      "kind": "tap",
+      "label": "Your turn",
+      "prompt": "Two can come with hard training. *Which one doesn't belong?*",
+      "options": [
+        {
+          "id": "a",
+          "text": "A burning feeling near the end of a hard set",
+          "correct": false,
+          "feedback": "That burn is just hard effort. Your muscles are complaining, not filing a police report.",
+          "line": "tap-a"
+        },
+        {
+          "id": "b",
+          "text": "Sharp pain that keeps getting worse",
+          "correct": true,
+          "feedback": "Right. Sharp or worsening pain is not a growth target.",
+          "line": "tap-b"
+        },
+        {
+          "id": "c",
+          "text": "Soreness the day after a new workout",
+          "correct": false,
+          "feedback": "Unfamiliar training can cause soreness later. Still not a scoreboard, but it's not the odd one out.",
+          "line": "tap-c"
+        }
+      ],
+      "skipFeedback": "Answer: B. Right. Sharp or worsening pain is not a growth target.",
+      "skipPrefix": "Answer: B.",
+      "advanceAfter": 2.6,
+      "voice": {
+        "prompt": "tap-prompt"
+      },
+      "gags": {
+        "police": {
+          "line": "tap-a",
+          "word": "police"
+        }
+      }
+    },
+    {
+      "id": "drag-detector",
+      "kind": "drag",
+      "label": "Your turn",
+      "prompt": "Load the *myth detector*.",
+      "target": "the myth detector",
+      "hint": "Drag a question onto {target} — or tap it, then tap {target}.",
+      "hintSelected": "Now tap {target} to load it.",
+      "hintPickFirst": "Pick a question first, then tap {target}.",
+      "tokens": [
+        {
+          "id": "claim",
+          "label": "What exactly is being claimed?",
+          "accept": true,
+          "feedback": "What exactly is being claimed? Pin it down.",
+          "line": "drag-claim"
+        },
+        {
+          "id": "explain",
+          "label": "What else could explain the result?",
+          "accept": true,
+          "feedback": "What else could explain the result? Like lost water on the scale.",
+          "line": "drag-explain"
+        },
+        {
+          "id": "evidence",
+          "label": "Does good evidence support the conclusion?",
+          "accept": true,
+          "feedback": "Does good evidence support the conclusion? Like logged weight improving over time.",
+          "line": "drag-evidence"
+        },
+        {
+          "id": "stranger",
+          "label": "A confident stranger said “always”",
+          "accept": false,
+          "feedback": "A confident stranger said always? Bounced. That's weak evidence. Confidence is not a citation.",
+          "line": "drag-stranger"
+        }
+      ],
+      "doneFeedback": "Detector loaded. Your eyebrows may rise. That is a feature.",
+      "skipFeedback": "Claim? Other explanations? Good evidence? A confident “always” is weak evidence.",
+      "outro": {
+        "line": "drag-done",
+        "text": "Detector loaded. Your eyebrows may rise. That is a feature.",
+        "duration": 3
+      },
+      "voice": {
+        "prompt": "drag-prompt",
+        "done": "drag-done"
+      },
+      "gags": {
+        "citation": {
+          "line": "drag-stranger",
+          "word": "citation"
+        },
+        "feature": {
+          "line": "drag-done",
+          "word": "feature"
+        }
+      }
+    },
+    {
+      "id": "quiz",
+      "kind": "quiz",
+      "label": "Check yourself",
+      "voice": {
+        "intro": "quiz-intro",
+        "right": "quiz-right",
+        "wrong": "quiz-wrong"
+      },
+      "captions": [
+        {
+          "line": "quiz-intro",
+          "text": "Two questions. Please don't forward the answers to the family group."
+        }
+      ],
+      "gags": {
+        "family": {
+          "line": "quiz-intro",
+          "word": "family"
+        },
+        "left": {
+          "line": "quiz-right",
+          "word": "left"
+        }
+      }
+    },
+    {
+      "id": "end",
+      "kind": "end",
+      "label": "Takeaways",
+      "voice": {
+        "lines": [
+          "end-1"
+        ],
+        "lead": 0.9
+      },
+      "captions": [
+        {
+          "line": "end-1",
+          "text": "You can't pick where fat leaves, and training doesn't require misery. Progress gradually, and judge trends over time."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your weight is lower immediately after a very sweaty workout. What most likely changed first?",
+      "options": [
+        "You lost fluid through sweating",
+        "Only belly fat was burned away",
+        "Muscle tissue changed into energy"
+      ],
+      "answer": 0,
+      "why": "A fast post-workout scale change mainly reflects fluid loss. Drinking replaces much of it."
+    },
+    {
+      "q": "You do many crunches and your abdominal endurance improves. What does that prove?",
+      "options": [
+        "Crunches remove fat only from the waist",
+        "The trained muscles became better at repeated work",
+        "Soreness guarantees visible abdominal definition"
+      ],
+      "answer": 1,
+      "why": "Local exercise can improve the trained muscle's endurance. It does not prove local fat loss."
+    }
+  ],
+  "takeaways": [
+    "You can train a muscle locally, but you cannot reliably choose where body fat leaves.",
+    "Sweat reflects cooling and fluid loss, not a direct measurement of fat loss.",
+    "Useful training is challenging, but pain and soreness are not scoreboards.",
+    "Young people can resistance train safely with suitable instruction and supervision."
+  ],
+  "sources": [
+    {
+      "short": "Vispute et al. 2011 (J Strength Cond Res)",
+      "label": "Vispute SS et al. (2011) J Strength Cond Res — abdominal exercise and abdominal fat",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21804427/"
+    },
+    {
+      "short": "Ramírez-Campillo et al. 2013 (J Strength Cond Res)",
+      "label": "Ramírez-Campillo R et al. (2013) J Strength Cond Res — localized training and regional fat change",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23222084/"
+    },
+    {
+      "short": "Roberts et al. 2020 (J Strength Cond Res)",
+      "label": "Roberts BM et al. (2020) J Strength Cond Res — sex differences in resistance-training adaptation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32218059/"
+    },
+    {
+      "short": "Damas et al. 2018 (Eur J Appl Physiol)",
+      "label": "Damas F et al. (2018) Eur J Appl Physiol — muscle damage is not required for hypertrophy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29282529/"
+    },
+    {
+      "short": "Faigenbaum et al. 2009 (NSCA position statement)",
+      "label": "Faigenbaum AD et al. (2009) NSCA position statement — youth resistance training",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19620931/"
+    },
+    {
+      "short": "National Academies Press (NCBI Bookshelf)",
+      "label": "National Academies Press via NCBI Bookshelf — sweating, water balance and exercise",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK231132/"
+    }
+  ]
+}

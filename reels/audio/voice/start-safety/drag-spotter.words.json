@@ -1,0 +1,67 @@
+[
+ {
+  "w": "Spotter",
+  "start": 0.1,
+  "end": 0.461
+ },
+ {
+  "w": "plan",
+  "start": 0.501,
+  "end": 0.722
+ },
+ {
+  "w": "agreed",
+  "start": 0.862,
+  "end": 1.203
+ },
+ {
+  "w": "before",
+  "start": 1.243,
+  "end": 1.504
+ },
+ {
+  "w": "the",
+  "start": 1.504,
+  "end": 1.564
+ },
+ {
+  "w": "lift,",
+  "start": 1.624,
+  "end": 1.825
+ },
+ {
+  "w": "including",
+  "start": 2.146,
+  "end": 2.567
+ },
+ {
+  "w": "when",
+  "start": 2.627,
+  "end": 2.747
+ },
+ {
+  "w": "they",
+  "start": 2.767,
+  "end": 2.887
+ },
+ {
+  "w": "should",
+  "start": 2.928,
+  "end": 3.088
+ },
+ {
+  "w": "touch",
+  "start": 3.128,
+  "end": 3.349
+ },
+ {
+  "w": "the",
+  "start": 3.469,
+  "end": 3.529
+ },
+ {
+  "w": "weight.",
+  "start": 3.589,
+  "end": 3.77
+ }
+]

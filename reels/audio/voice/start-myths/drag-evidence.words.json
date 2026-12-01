@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Does",
+  "start": 0.1,
+  "end": 0.281
+ },
+ {
+  "w": "good",
+  "start": 0.321,
+  "end": 0.461
+ },
+ {
+  "w": "evidence",
+  "start": 0.521,
+  "end": 0.842
+ },
+ {
+  "w": "support",
+  "start": 0.862,
+  "end": 1.143
+ },
+ {
+  "w": "the",
+  "start": 1.183,
+  "end": 1.243
+ },
+ {
+  "w": "conclusion?",
+  "start": 1.283,
+  "end": 1.784
+ },
+ {
+  "w": "Like",
+  "start": 2.205,
+  "end": 2.426
+ },
+ {
+  "w": "logged",
+  "start": 2.506,
+  "end": 2.747
+ },
+ {
+  "w": "weight",
+  "start": 2.787,
+  "end": 3.007
+ },
+ {
+  "w": "improving",
+  "start": 3.108,
+  "end": 3.529
+ },
+ {
+  "w": "over",
+  "start": 3.569,
+  "end": 3.689
+ },
+ {
+  "w": "time.",
+  "start": 3.729,
+  "end": 3.99
+ }
+]

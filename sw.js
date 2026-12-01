@@ -1,7 +1,7 @@
 /* LiftLog service worker — precaches the app shell + data.json, cache-first, versioned. */
 'use strict';
 
-const VERSION = 'liftlog-v202610161339';
+const VERSION = 'liftlog-v202612012027';
 const ASSETS = [
   './',
   './index.html',
@@ -29,6 +29,7 @@ const ASSETS = [
   './learn/recovery.json',
   './learn/nutrition.json',
   './learn/supplements.json',
+  './learn/reels.json',
   './data.json',
   './foods.json',
   './guides.json',
@@ -54,10 +55,41 @@ self.addEventListener('install', event => {
          max-age=600, so without it a worker installed within ten minutes of a
          visit precached the PREVIOUS build's files under the NEW version name
          -- the build stamp claimed the latest build while old code ran. */
-      .then(cache => cache.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' }))))
+      .then(cache => cache.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' }))).then(() => precacheReels(cache)))
       .then(() => self.skipWaiting())
   );
 });
+
+/* Live reels (./reels/, built by build/reels/ship_reels.mjs). The reel core -- engine, GSAP, lesson
+   JSON, skin + kit + scene code, narration word timings (~1.2 MB for the 5 start-section reels) -- is listed in
+   reels/precache.json and cached here so a reel plays offline. Narration and sound-kit AUDIO is
+   not: it is cached the first time it plays (see the fetch handler). Best effort -- a reel that is
+   not cached makes Learn fall back to the written lesson, so it must never fail the install. */
+const REEL_MANIFEST = './reels/precache.json';
+function precacheReels(cache) {
+  return fetch(new Request(REEL_MANIFEST, { cache: 'reload' }))
+    .then(res => (res.ok ? res.json() : null))
+    .then(m => (m && Array.isArray(m.precache) ? cache.addAll(m.precache.map(u => new Request(u, { cache: 'reload' }))) : null))
+    .catch(() => { /* no reels shipped, or offline mid-install */ });
+}
+const REEL_AUDIO = /\.(mp3|ogg)$/i;
+function reelResponse(req, url) {
+  /* one cache entry per file: embed.html is opened with ?lesson=&skin=&token= */
+  const key = new Request(url.origin + url.pathname);
+  return caches.match(key).then(cached => {
+    if (cached) {
+      /* audio never changes within a build (a new deploy is a new cache), so no background re-download */
+      if (!REEL_AUDIO.test(url.pathname)) fetch(key, { cache: 'no-cache' }).then(res => {
+        if (res && res.ok) caches.open(VERSION).then(c => c.put(key, res));
+      }).catch(() => { /* offline -- cached copy already served */ });
+      return cached;
+    }
+    return fetch(req).then(res => {
+      if (res && res.ok && res.status === 200) { const copy = res.clone(); caches.open(VERSION).then(c => c.put(key, copy)); }
+      return res;
+    }).catch(() => Response.error());   /* offline + not cached: the reel plays silently with captions */
+  });
+}
 
 self.addEventListener('activate', event => {
   event.waitUntil(
@@ -79,6 +111,10 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // never touch cross-origin (e.g. YouTube links)
+
+  // Live reels first: the reel's iframe page is a navigation too, and the navigation
+  // branch below would store it as the app shell (./index.html).
+  if (url.pathname.indexOf('/reels/') !== -1) { event.respondWith(reelResponse(req, url)); return; }
 
   // Navigations: network-first so a deployed fix actually arrives, falling back
   // to the cached shell when offline. Cache-first here meant the app could sit

@@ -1,0 +1,47 @@
+[
+ {
+  "w": "Beginners",
+  "start": 0.161,
+  "end": 0.604
+ },
+ {
+  "w": "often",
+  "start": 0.785,
+  "end": 1.027
+ },
+ {
+  "w": "get",
+  "start": 1.087,
+  "end": 1.208
+ },
+ {
+  "w": "better",
+  "start": 1.308,
+  "end": 1.57
+ },
+ {
+  "w": "at",
+  "start": 1.691,
+  "end": 1.792
+ },
+ {
+  "w": "judging",
+  "start": 1.852,
+  "end": 2.194
+ },
+ {
+  "w": "it",
+  "start": 2.234,
+  "end": 2.315
+ },
+ {
+  "w": "through",
+  "start": 2.355,
+  "end": 2.536
+ },
+ {
+  "w": "practice.",
+  "start": 2.577,
+  "end": 2.999
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "music": {
+  "credit": "\"Chill lofi inspired\" by omfgdude, seamless loop edit by qubodup \u2014 OpenGameArt.org (CC0)",
+  "page": "https://opengameart.org/content/chill-lofi-inspired-loop-edit",
+  "lufs": -16.2
+ },
+ "sources": {
+  "\"Chill lofi inspired\" by omfgdude, seamless loop edit by qubodup \u2014 OpenGameArt.org (CC0)": [
+   "chilllofir-loop.ogg"
+  ],
+  "BigSoundBank.com, Joseph Sardin (CC0 1.0)": [
+   "0220_marker-indelible-marker.ogg",
+   "0221_pencil-1.ogg",
+   "0425_nocturnal-insect-2.ogg",
+   "1220_ball-paper-1.ogg",
+   "1426_felt-coloring.ogg",
+   "3234_pencil-3.ogg",
+   "3420_rope-1.ogg",
+   "3421_rope-2.ogg"
+  ],
+  "Kenney.nl \u2014 casinoaudio pack (CC0 1.0)": [
+   "k_casinoaudio_card-place-1.ogg",
+   "k_casinoaudio_card-place-2.ogg",
+   "k_casinoaudio_card-place-3.ogg",
+   "k_casinoaudio_card-place-4.ogg",
+   "k_casinoaudio_card-shove-1.ogg",
+   "k_casinoaudio_card-slide-1.ogg",
+   "k_casinoaudio_card-slide-2.ogg",
+   "k_casinoaudio_card-slide-3.ogg",
+   "k_casinoaudio_cards-pack-take-out-1.ogg"
+  ],
+  "Kenney.nl \u2014 impactsounds pack (CC0 1.0)": [
+   "k_impactsounds_impactSoft_medium_001.ogg",
+   "k_impactsounds_impactWood_light_000.ogg",
+   "k_impactsounds_impactWood_light_001.ogg",
+   "k_impactsounds_impactWood_light_002.ogg",
+   "k_impactsounds_impactWood_light_003.ogg",
+   "k_impactsounds_impactWood_light_004.ogg"
+  ],
+  "Kenney.nl \u2014 musicjingles pack (CC0 1.0)": [
+   "k_musicjingles_jingles_PIZZI02.ogg",
+   "k_musicjingles_jingles_PIZZI04.ogg",
+   "k_musicjingles_jingles_PIZZI08.ogg",
+   "k_musicjingles_jingles_PIZZI09.ogg",
+   "k_musicjingles_jingles_PIZZI10.ogg",
+   "k_musicjingles_jingles_PIZZI16.ogg"
+  ],
+  "Kenney.nl \u2014 rpgaudio pack (CC0 1.0)": [
+   "k_rpgaudio_bookPlace1.ogg",
+   "k_rpgaudio_bookPlace2.ogg",
+   "k_rpgaudio_bookPlace3.ogg"
+  ],
+  "OpenGameArt.org \u2014 book-flip-sounds (CC0 1.0)": [
+   "BookFlip1.wav",
+   "BookFlip10.wav",
+   "BookFlip4.wav",
+   "BookFlip7.wav"
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Your",
+  "start": 0.1,
+  "end": 0.24
+ },
+ {
+  "w": "brain",
+  "start": 0.301,
+  "end": 0.561
+ },
+ {
+  "w": "gets",
+  "start": 0.641,
+  "end": 0.882
+ },
+ {
+  "w": "better",
+  "start": 1.002,
+  "end": 1.262
+ },
+ {
+  "w": "at",
+  "start": 1.383,
+  "end": 1.483
+ },
+ {
+  "w": "recruiting",
+  "start": 1.583,
+  "end": 2.004
+ },
+ {
+  "w": "muscle,",
+  "start": 2.044,
+  "end": 2.344
+ },
+ {
+  "w": "and",
+  "start": 2.705,
+  "end": 2.825
+ },
+ {
+  "w": "at",
+  "start": 2.885,
+  "end": 2.966
+ },
+ {
+  "w": "coordinating",
+  "start": 3.046,
+  "end": 3.647
+ },
+ {
+  "w": "the",
+  "start": 3.687,
+  "end": 3.747
+ },
+ {
+  "w": "setup,",
+  "start": 3.807,
+  "end": 4.108
+ },
+ {
+  "w": "balance",
+  "start": 4.448,
+  "end": 4.789
+ },
+ {
+  "w": "and",
+  "start": 4.809,
+  "end": 4.909
+ },
+ {
+  "w": "path.",
+  "start": 4.949,
+  "end": 5.19
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "w": "You",
+  "start": 0.1,
+  "end": 0.22
+ },
+ {
+  "w": "can't",
+  "start": 0.28,
+  "end": 0.541
+ },
+ {
+  "w": "pick",
+  "start": 0.621,
+  "end": 0.801
+ },
+ {
+  "w": "where",
+  "start": 0.881,
+  "end": 1.062
+ },
+ {
+  "w": "fat",
+  "start": 1.122,
+  "end": 1.342
+ },
+ {
+  "w": "leaves,",
+  "start": 1.422,
+  "end": 1.683
+ },
+ {
+  "w": "and",
+  "start": 1.763,
+  "end": 1.883
+ },
+ {
+  "w": "training",
+  "start": 1.923,
+  "end": 2.243
+ },
+ {
+  "w": "doesn't",
+  "start": 2.303,
+  "end": 2.584
+ },
+ {
+  "w": "require",
+  "start": 2.624,
+  "end": 2.984
+ },
+ {
+  "w": "misery.",
+  "start": 3.025,
+  "end": 3.325
+ },
+ {
+  "w": "Progress",
+  "start": 3.786,
+  "end": 4.206
+ },
+ {
+  "w": "gradually,",
+  "start": 4.346,
+  "end": 4.827
+ },
+ {
+  "w": "and",
+  "start": 5.188,
+  "end": 5.288
+ },
+ {
+  "w": "judge",
+  "start": 5.368,
+  "end": 5.648
+ },
+ {
+  "w": "trends",
+  "start": 5.729,
+  "end": 6.009
+ },
+ {
+  "w": "over",
+  "start": 6.069,
+  "end": 6.209
+ },
+ {
+  "w": "time.",
+  "start": 6.249,
+  "end": 6.53
+ }
+]
