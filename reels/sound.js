@@ -9,7 +9,10 @@
    Beyond one-shot cues the bus runs:
      • LAYERS — continuous sounds whose level follows the animation every frame:
            ctx.hold('strain', 0..1)   (the scene's tick() reads the lift × the tension meter)
-       Kits supply the loop; the bus sets level + pitch, silences it on pause, mute and beat change.
+       Kits supply the loop; the bus sets its level, silences it on pause, mute and beat change. Since the
+       Dec 2026 strain redesign the loop is quiet and low at ONE pitch (no climb with tension), and the bus
+       finds the PEAK of each lift on the same level curve (it stops rising, or starts falling) and plays the
+       kit's short peak creak there once (kit.accent('strain')) — scenes need no extra cue.
      • AMBIENCE — 'ambient.*' cues switch a quiet looping bed (night crickets, day room, …).
      • MUSIC BED — one loop per kit (or lesson.music), WebAudio so it loops gaplessly. It DUCKS:
            voice      → 15 %            (bus.duck('voice', .15) while a narration line sounds; was 25 % until
@@ -182,20 +185,55 @@ RE.createSoundBus = function createSoundBus(opts = {}) {
 
   /* ------------------------------------------------------------------ layers (continuous, follow the animation) */
   const layers = {};
+  /* PEAK of a lift, read off the level curve alone: once the level has climbed to >= min (and at least `push`
+     over its low point), the peak is where it stops rising (no new high for `hold` s) or starts falling (`drop`
+     under its high). Falling only drags the low point (and the high) down with it, so the way down never counts
+     as a push. One accent per push; a
+     second push inside the same lift re-arms after the level falls under `rearm` × the last peak, or climbs
+     `higher` over it (a stepped lift: the real top gets its creak too). `gap` = the shortest time between two
+     accents. Times on an unpaused clock (frozen while the reel is paused). Mirrored
+     in sound/build/ab_strain.py detect_peaks(). */
+  const PEAK = { min: .3, push: .15, drop: .05, hold: .22, gap: .3, rearm: .6, higher: .15, eps: .003 };
+  function peakTrack(name, L, v) {
+    const t = performance.now() / 1000, dt = L.lastAt ? Math.min(.1, Math.max(0, t - L.lastAt)) : 0;
+    L.lastAt = t;
+    if (paused) return;
+    L.pt += dt;
+    if (v <= .02 && !L.pk) return;
+    const P = L.pk || (L.pk = { max: v, lo: v, at: L.pt, fired: false, top: 0 });
+    if (!P.fired) {
+      if (v < P.lo && P.max - P.lo < PEAK.push) { P.lo = v; P.max = v; P.at = L.pt; }     /* still going down: no push yet */
+      else if (v > P.max + PEAK.eps) { P.max = v; P.at = L.pt; }
+      /* (a lift whose level snaps from its top straight to 0 fires here too, on that last frame) */
+      else if (P.max >= PEAK.min && P.max - P.lo >= PEAK.push && (v < P.max - PEAK.drop || L.pt - P.at >= PEAK.hold) && L.pt - L.lastPeak >= PEAK.gap) {
+        P.fired = true; P.top = P.max; L.lastPeak = L.pt;
+        let played = false;
+        if (ctx && !muted && kit && kit.accent) { try { played = !!kit.accent(name, { intensity: P.top }, env()); } catch (e) { /* */ } }
+        L.peaks.push({ at: bus_clock(), level: +P.top.toFixed(3), played });
+        if (L.peaks.length > 200) L.peaks.shift();
+      }
+    }
+    if (v <= .02) { L.pk = null; return; }
+    if (!P.fired) return;
+    if (v < P.top * PEAK.rearm) { P.fired = false; P.max = P.lo = v; P.at = L.pt; }
+    else if (v > P.top + PEAK.higher) { P.fired = false; P.lo = P.top; P.max = v; P.at = L.pt; }
+  }
   function hold(name, level) {
-    const L = layers[name] || (layers[name] = { level: 0, h: null, peak: 0, on: 0 });
+    const L = layers[name] || (layers[name] = { level: 0, h: null, peak: 0, on: 0, pt: 0, lastAt: 0, lastPeak: -9, pk: null, peaks: [] });
     const v = Math.max(0, Math.min(1, +level || 0));
     if (v > .02 && L.level <= .02) L.on++;
     L.level = v; L.peak = Math.max(L.peak, v);
+    peakTrack(name, L, v);
     if (!ctx || muted || !kit || !kit.loop) return;
     if (!L.h && v > .02) L.h = kit.loop(name, env()) || null;
     if (L.h) L.h.set(paused ? 0 : v);
   }
+  /* peaks: the accents fired so far ({ at: bus clock, level, played }) — tests and the A/B renderer */
   function layerInfo(name) {
     const L = layers[name];
-    if (!L) return { level: 0, audible: false, starts: 0, peak: 0, playing: false, ctx: ctx ? ctx.state : 'none' };
+    if (!L) return { level: 0, audible: false, starts: 0, peak: 0, playing: false, peaks: [], ctx: ctx ? ctx.state : 'none' };
     return { level: L.level, audible: L.level > .02 && !muted && !paused && !!L.h && !!ctx && ctx.state === 'running',
-      playing: !!L.h, starts: L.on, peak: L.peak, ctx: ctx ? ctx.state : 'none' };
+      playing: !!L.h, starts: L.on, peak: L.peak, peaks: L.peaks.slice(), ctx: ctx ? ctx.state : 'none' };
   }
 
   /* ------------------------------------------------------------------ ambience beds */
@@ -432,7 +470,7 @@ RE.createSoundBus = function createSoundBus(opts = {}) {
     /* the player calls these */
     beat(n, beat) {
       mode = beat ? beat.kind || 'scene' : 'start';
-      for (const k in layers) hold(k, 0);
+      for (const k in layers) { layers[k].pk = null; hold(k, 0); }   /* a beat change is not a lift's peak */
       voice.stop();
     },
     pause() {

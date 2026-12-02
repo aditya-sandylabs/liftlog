@@ -1,7 +1,7 @@
 /* LiftLog service worker — precaches the app shell + data.json, cache-first, versioned. */
 'use strict';
 
-const VERSION = 'liftlog-v202612012027';
+const VERSION = 'liftlog-v202612022039';
 const ASSETS = [
   './',
   './index.html',
